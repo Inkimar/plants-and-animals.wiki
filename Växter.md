@@ -1,1 +1,179 @@
-Växter
+# Växter
+
+1. Hästkastanj
+2. Ek 
+3. Lönn, 
+4. Hägg, 
+5. Slån, 
+6. Björk ( vårtbjörk )
+7. Maskros 
+8. Tusenstjärna
+9. Skelört(Schelört)
+10. Jordreva 
+11. Nagelört 
+12. Mandelblom
+13. Brännäsla 
+14. Vitplister
+15. Vitsippa 
+16. Svalört
+17. Löktrav
+18. Backtrav
+19. Vårbrodd
+20. Vitgröe
+21. Penningört
+
+Latin <br>
+* Album = vit
+* Poaceae = gräs
+
+***
+[Hästkastanj, lat **'Släkte: Aesculus hästkastanjer'**]
+(http://linnaeus.nrm.se/flora/di/hippocastana/aescu/aeschip.html)<br>
+![Hästkastanj](http://linnaeus.nrm.se/flora/di/hippocastana/aescu/aeschip12.jpg) <br>
+Löv <br>
+![Hästkastanj](http://linnaeus.nrm.se/flora/di/hippocastana/aescu/aeschip2.jpg)
+
+***
+[EK, lat **'Släkte: Quercus ekar'**]
+(http://linnaeus.nrm.se/flora/di/faga/querc/querrob.html)<br>
+![Ek](http://linnaeus.nrm.se/flora/di/faga/querc/querrob15.jpg) <br>
+Löv <br>
+![EK](http://linnaeus.nrm.se/flora/di/faga/querc/querrob1.jpg)
+
+***
+[Lönn, lat **'Släkte: Acer lönnar'**]
+(http://linnaeus.nrm.se/flora/di/acera/acer/acerpla.html)<br>
+![Lönn](http://linnaeus.nrm.se/flora/di/acera/acer/acerpla3.jpg) <br>
+Löv <br>
+![Lönn](http://linnaeus.nrm.se/flora/di/acera/acer/acerpla2.jpg)
+
+***
+[Hägg, lat **'Art: Prunus padus (Släkte: Prunus)'**]
+(http://linnaeus.nrm.se/flora/di/rosa/prunu/prunpad.html)<br>
+![Hägg](http://linnaeus.nrm.se/flora/di/rosa/prunu/prunpad8.jpg) <br>
+Blomma <br>
+![Hägg](http://linnaeus.nrm.se/flora/di/rosa/prunu/prunpad3.jpg)
+
+***
+[Slån, lat **'Art: Prunus spinosa (Släkte: Prunus)'**]
+(http://linnaeus.nrm.se/flora/di/rosa/prunu/prunspi.html)<br>
+![Slån](http://linnaeus.nrm.se/flora/di/rosa/prunu/prunspi8.jpg) <br>
+Blomma <br>
+![Slån](http://linnaeus.nrm.se/flora/di/rosa/prunu/prunspi1.jpg)<br>
+Bär <br>
+![Slån](http://linnaeus.nrm.se/flora/di/rosa/prunu/prunspi11.jpg)
+
+***
+Vårtbjörk vanligast i Stockholmsområdet  ( andra: Glasbjörk och Dvärgbjörk ) <br>
+[Vårtbjörk, lat **'Art: Betula pendula  (Släkte: Betula)'**]
+(http://linnaeus.nrm.se/flora/di/betula/betul/betupen.html)<br>
+![Björk](http://linnaeus.nrm.se/flora/di/betula/betul/betupen4.jpg) <br>
+Löv <br>
+![Björk](http://linnaeus.nrm.se/flora/di/betula/betul/betupen3.jpg)<br>
+
+***
+[Maskros, lat **'Art: Betula pendula  (Släkte: Betula)'**]
+(http://linnaeus.nrm.se/flora/di/astera/tarax/welcome.html)<br>
+![Maskros](http://linnaeus.nrm.se/flora/di/astera/tarax/tararud8.jpg) <br>
+
+***
+[Tusensköna, lat **'Art: Bellis perennis'**]
+(http://linnaeus.nrm.se/flora/di/astera/belli/bellper.html)<br>
+![Tusenstjärna](http://linnaeus.nrm.se/flora/di/astera/belli/bellper7.jpg) <br>
+
+***
+[Skelört, lat **'Art: Chelidonium majus'**]
+(http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj.html)<br>
+![Skelört](http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj9.jpg) <br>
+Löv <br>
+![Skelört](http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj6.jpg) <br>
+
+***
+[Skelört, lat **'Art: Chelidonium majus'**]
+(http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj.html)<br>
+![Skelört](http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj9.jpg) <br>
+Löv <br>
+![Skelört](http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj6.jpg) <br>
+
+***
+[Jordreva, lat **'Art: Glechoma hederacea L.'**]
+(http://linnaeus.nrm.se/flora/di/lamia/glech/gleched.html)<br>
+![Jordreva](http://linnaeus.nrm.se/flora/di/lamia/glech/gleched4.jpg) <br>
+
+***
+[Nagelört, lat **'Art: Glechoma hederacea L.'**]
+(http://linnaeus.nrm.se/flora/di/brassica/eroph/eropver.html)<br>
+Bild-1 <br>
+![Jordreva](http://linnaeus.nrm.se/flora/di/brassica/eroph/eropver7.jpg) <br>
+Bild-2 <br>
+![Jordreva](http://linnaeus.nrm.se/flora/di/brassica/eroph/eropver1.jpg) <br>
+
+***
+[Mandelblom, lat **'Art: Saxifraga granulata'**]
+(http://linnaeus.nrm.se/flora/di/saxifraga/saxif/saxigra.html)<br>
+![Mandelblom](http://linnaeus.nrm.se/flora/di/saxifraga/saxif/saxigra5.jpg) <br>
+
+***
+[Brännäsla, lat **'Art: Urtica dioica'**]
+(http://linnaeus.nrm.se/flora/di/urtica/urtic/urtidio.html)<br>
+![Brännäsla](http://linnaeus.nrm.se/flora/di/urtica/urtic/urtidio3.jpg) <br>
+
+***
+[Vitplister, lat **'Art: Lamium album'**] 
+(http://linnaeus.nrm.se/flora/di/lamia/lamiu/lamialb.html)<br>
+![Vitplister](http://linnaeus.nrm.se/flora/di/lamia/lamiu/lamialb6.jpg) <br>
+
+***
+[Vitsippa, lat **'Art: Anemone nemorosa'**] 
+(http://linnaeus.nrm.se/flora/di/ranuncula/anemo/anemnem.htmll)<br>
+Bild-1 <br>
+![Vitsippa](http://linnaeus.nrm.se/flora/di/ranuncula/anemo/anemnem9.jpg) <br>
+Bild-2 <br>
+![Vitsippa](http://linnaeus.nrm.se/flora/di/ranuncula/anemo/anemnem10.jpg) <br>
+
+***
+[Svalört, lat **'Art: Ranunculus ficaria, familjen ranunkelväxter '**] 
+(http://linnaeus.nrm.se/flora/di/ranuncula/ranun/ranufic.html)<br>
+![Svalört](http://linnaeus.nrm.se/flora/di/ranuncula/ranun/ranufic4.jpg) <br>
+
+***
+[Löktrav, lat **'Art: Ranunculus ficaria, familjen ranunkelväxter '**] 
+(http://linnaeus.nrm.se/flora/di/brassica/allia/allipet.html)<br>
+Bild-1 <br>
+![Löktrav](http://linnaeus.nrm.se/flora/di/brassica/allia/allipet11.jpg) <br>
+Bild-2 <br>
+![Löktrav](http://linnaeus.nrm.se/flora/di/brassica/allia/allipet8.jpg) <br>
+
+***
+[Backtrav, lat **'Art: Arabidopsis thaliana'**] 
+(http://linnaeus.nrm.se/flora/di/brassica/arabs/arabtha.html)<br>
+Bild-1 <br>
+![Backtrav](http://linnaeus.nrm.se/flora/di/brassica/arabs/arabtha6.jpg) <br>
+Bild-2 <br>
+![Backtrav](http://linnaeus.nrm.se/flora/di/brassica/arabs/arabtha5.jpg) <br>
+
+***
+[Vårbrodd, lat **'Art: Anthoxanthum odoratum, familj Gräs ( lat. Poaceae )'**] 
+(http://linnaeus.nrm.se/flora/mono/poa/antho/anthodo.html)<br>
+Bild-1 <br>
+![Vårbrodd](http://linnaeus.nrm.se/flora/mono/poa/antho/anthodo3.jpg) <br>
+Bild-2 <br>
+![Vårbrodd](http://linnaeus.nrm.se/flora/mono/poa/antho/anthodo6.jpg) <br>
+
+***
+[Vitgröe, lat **'Art: Poa annua, familj Gräs ( lat. Poaceae )'**] 
+(http://linnaeus.nrm.se/flora/mono/poa/poa/poaann.html)<br>
+Bild-1, ser ut som pyramid <br>
+![Vitgröe](http://linnaeus.nrm.se/flora/mono/poa/poa/poaann4.jpg) <br>
+Bild-2 <br>
+![Vitgröe](http://linnaeus.nrm.se/flora/mono/poa/poa/poaann2.jpg) <br>
+Bild-3 <br>
+![Vitgröe](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Poa_annua.jpg/799px-Poa_annua.jpg) <br>
+
+***
+[Penningört, lat **'Art: Anthoxanthum odoratum, familj Gräs ( lat. Poaceae )'**] 
+(http://linnaeus.nrm.se/flora/di/brassica/thlas/thlaarv.html)<br>
+Bild-1 <br>
+![Penningört](http://linnaeus.nrm.se/flora/di/brassica/thlas/thlaarv1.jpg) <br>
+Bild-2 <br>
+![Penningört](http://linnaeus.nrm.se/flora/di/brassica/thlas/thlaarv5.jpg) <br>
