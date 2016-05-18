@@ -28,6 +28,8 @@
 1. x ...
 2. y ...
 
+***
+
 ## Not on list.
 **Chaerophyllum** <br>
 
@@ -36,6 +38,9 @@
 2. [Rotkörvel, lat 'Chaerophyllum bulbosum L.']
 (http://linnaeus.nrm.se/flora/di/apia/chaer/chaebul.html)
 
+
+***
+
 ## Short Latin
 * Album = vit
 * Nigrum = svart
@@ -43,7 +48,11 @@
 * Viride = Green
 * Poaceae = gräs
 
+
+***
+
 ##  familj enhjärtbladiga växter 
+
 ### Gräs
 "Gräs (Poaceae, tidigare Gramineae) en familj **enhjärtbladiga växter** med omkring 9 000 arter i hela världen" 
 [Gräs](https://sv.wikipedia.org/wiki/Halvgr%C3%A4s)
