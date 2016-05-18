@@ -43,6 +43,17 @@
 * Viride = Green
 * Poaceae = gräs
 
+## Gräs
+"Gräs (Poaceae, tidigare Gramineae) en familj **enhjärtbladiga växter** med omkring 9 000 arter i hela världen" 
+[Gräs](https://sv.wikipedia.org/wiki/Halvgr%C3%A4s)
+
+## Halvgräs
+ "Halvgräs (Cyperaceae) är en växtfamilj bland de **enhjärtbladiga växterna**. Dessa växter är örter som till det yttre liknar gräsen, med vilka de också är ganska nära besläktade" källa 'Wikipedia' <br>
+[Halvgräs](https://sv.wikipedia.org/wiki/Gr%C3%A4s)
+
+## Tågväxter
+"Tågväxter (Juncaceae) är en familj ibland de **enhjärtbladiga växterna** med 6 släkten och cirka 430 arter." <br>
+[Tågväxter](https://sv.wikipedia.org/wiki/T%C3%A5gv%C3%A4xter)
 
 ***
 [Hästkastanj, lat **'Släkte: Aesculus hästkastanjer'**]
