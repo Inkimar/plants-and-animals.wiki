@@ -29,12 +29,18 @@
 2. y ...
 
 ## Not on list.
-1. [Rysskörvel](http://linnaeus.nrm.se/flora/di/apia/chaer/chaepre.html)
-2. [Rotkörvel](http://linnaeus.nrm.se/flora/di/apia/chaer/chaebul.html)
+1. [Rysskörvel, lat 'Chaerophyllum prescottii DC.']
+(http://linnaeus.nrm.se/flora/di/apia/chaer/chaepre.html)
+2. [Rotkörvel, lat 'Chaerophyllum bulbosum L.']
+(http://linnaeus.nrm.se/flora/di/apia/chaer/chaebul.html)
 
 ## Short Latin
 * Album = vit
+* Nigrum = svart
+* Flavum = Yellow
+* Viride = Green
 * Poaceae = gräs
+
 
 ***
 [Hästkastanj, lat **'Släkte: Aesculus hästkastanjer'**]
