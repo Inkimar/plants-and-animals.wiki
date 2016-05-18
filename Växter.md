@@ -6,9 +6,9 @@
 3. Lönn, 
 4. Hägg, 
 5. Slån, 
-6. Björk ( vårtbjörk )
+6. Björk ( *Vårtbjörk* i första hand - *Glasbjörk* i andra hand)
 7. Maskros 
-8. Tusenstjärna
+8. Tusensköna
 9. Skelört(Schelört)
 10. Jordreva 
 11. Nagelört 
