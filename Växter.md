@@ -3,10 +3,10 @@
 ## First list ( 2016-05-12) .... more lists will come .
 1. Hästkastanj
 2. Ek 
-3. Lönn, 
-4. Hägg, 
+3. Lönn
+4. Björk ( *Vårtbjörk* i första hand - *Glasbjörk* i andra hand)
 5. Slån, 
-6. Björk ( *Vårtbjörk* i första hand - *Glasbjörk* i andra hand)
+6. Hägg
 7. Maskros 
 8. Tusensköna
 9. Skelört(Schelört)
