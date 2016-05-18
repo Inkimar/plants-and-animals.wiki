@@ -90,12 +90,12 @@ Löv <br>
 ![Björk](http://linnaeus.nrm.se/flora/di/betula/betul/betupen3.jpg)<br>
 
 ***
-[Maskros, lat **'Art: Betula pendula  (Släkte: Betula)'**]
+[Maskros, lat **'Art: Taraxacum F. H. Wigg.  (Släkte: Taraxacum)'**]
 (http://linnaeus.nrm.se/flora/di/astera/tarax/welcome.html)<br>
 ![Maskros](http://linnaeus.nrm.se/flora/di/astera/tarax/tararud8.jpg) <br>
 
 ***
-[Tusensköna, lat **'Art: Bellis perennis'**]
+[Tusensköna, lat **'Art: Bellis perennis' (Släkte: Bellis)**]
 (http://linnaeus.nrm.se/flora/di/astera/belli/bellper.html)<br>
 ![Tusenstjärna](http://linnaeus.nrm.se/flora/di/astera/belli/bellper7.jpg) <br>
 
