@@ -51,7 +51,7 @@
 
 ***
 
-##  familj enhjärtbladiga växter 
+##  Familj enhjärtbladiga växter 
 
 ### Gräs
 "Gräs (Poaceae, tidigare Gramineae) en familj **enhjärtbladiga växter** med omkring 9 000 arter i hela världen" 
@@ -67,8 +67,7 @@
 
 
 ***
-
-#First list ( 2016-05-12)
+# First list ( 2016-05-12) with images
 ***
 [Hästkastanj, lat **'Släkte: Aesculus hästkastanjer'**]
 (http://linnaeus.nrm.se/flora/di/hippocastana/aescu/aeschip.html)<br>
