@@ -25,8 +25,24 @@
 
 ## Second list ( 2016-05-19)
 
-1. x ...
-2. y ...
+1. hundäxing
+2. Ryssgube
+3. sommargyllen
+4. Hundkex
+5. Spansk körvel
+6. Gullviva
+7. Mistel
+8. Förgätmigej
+9. Ros, Rosa SP
+10. Kirskål eller Kärs.
+11. Tall
+12. Alm
+13. Hallon
+14. Måbär
+15. Berberis
+16. Stinksyska
+17. Flenört
+18. Ramslök
 
 ***
 
