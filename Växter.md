@@ -27,22 +27,22 @@
 
 1. Hundäxing (**Dactylis**), gräs
 2. Ryssgube (**Bunias orientalis**)
-3. sommargyllen (**Barbarea vulgaris **)
-4. Hundkex (**Anthriscus sylvestris **)
-5. Spansk körvel (**Myrrhis odorata **)
-6. Gullviva (**Primula veris **)
-7. Mistel (**lat. **)
+3. sommargyllen (**Barbarea vulgaris**)
+4. Hundkex (**Anthriscus sylvestris**)
+5. Spansk körvel (**Myrrhis odorata**)
+6. Gullviva (**Primula veris**)
+7. Mistel
 8. Förgätmigej (**Myosotis scorpioides**)
 9. Familj Rosväxter,  (**Rosa SP**)
 10. Kirskål eller Kärs. (**Aegopodium podagraria**)
-11. Tall (**Pinus sylvestris **)
+11. Tall (**Pinus sylvestris**)
 12. Alm (**Ulmus glabra**)
-13. Hallon (**Rubus idaeus) **)
+13. Hallon (**Rubus idaeus)**)
 14. Måbär (**Ribes alpinum **)
-15. Berberis (**Ribes alpinum **), värdväxt för svartrost
+15. Berberis (**Ribes alpinum**), värdväxt för svartrost
 16. Stinksyska (**Stachys sylvatica**) - Familj  Kransblommiga växter/ Plisterväxter
-17. Flenört (**Scrophularia nodosa **)
-18. Ramslök (**Allium ursinum **)
+17. Flenört (**Scrophularia nodosa**)
+18. Ramslök (**Allium ursinum**)
 
 ***
 
