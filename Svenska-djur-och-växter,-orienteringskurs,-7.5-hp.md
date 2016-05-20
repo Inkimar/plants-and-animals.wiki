@@ -3,7 +3,11 @@ private course-notes from the course [Svenska djur och växter, orienteringskurs
 
 ****
 
-I am using images and sound from -> 
+I am using text and images + sound from the following sites -> 
 * [naturforskaren](https://dina-web.net/naturalist/) 
 * [P2-fågeln](http://sverigesradio.se/sida/default.aspx?programid=3275)
 * [My own images, Flickr](https://www.flickr.com/photos/141632080@N04/with/26520090064/)
+* [Virtuella floran](http://linnaeus.nrm.se/flora/)
+* [Wikipedia](https://sv.wikipedia.org)
+
+***
