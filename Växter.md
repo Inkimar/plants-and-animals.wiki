@@ -240,7 +240,7 @@ Bild-2 <br>
 
 ***
 ## Second list ( 2016-05-19)
-Hundäxing ( Poaceae)  har en fram- och en bak-sida. åLngsmala blad, ett blad fäster alltid vid en nod, bladsida omsluter stjälken.
+Hundäxing ( Poaceae)  har en fram- och en bak-sida. långsmala blad, ett blad fäster alltid vid en nod, bladsida omsluter stjälken.
 [Hundäxing, lat **'Poaceae'**] 
 (https://sv.wikipedia.org/wiki/Hund%C3%A4xing)<br>
 ![Hundäxing](http://c1.staticflickr.com/8/7033/26520090064_0f140819ac_n.jpg) <br>
