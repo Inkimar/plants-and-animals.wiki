@@ -240,13 +240,14 @@ Bild-2 <br>
 
 ***
 ## Second list ( 2016-05-19)
-[Hundäxing, lat **'Rosa'**] 
+Hundäxing ( Poaceae)  har en fram- och en bak-sida. åLngsmala blad, ett blad fäster alltid vid en nod, bladsida omsluter stjälken.
+[Hundäxing, lat **'Poaceae'**] 
 (https://sv.wikipedia.org/wiki/Hund%C3%A4xing)<br>
-Bild-2 <br>
+den vita hinnan är snärp <br>
 ![Hundäxing](http://c1.staticflickr.com/8/7033/26520090064_0f140819ac_n.jpg) <br>
 Bild-2 <br>
 ![Hundäxing](http://c7.staticflickr.com/8/7696/26520089854_f22b65b202_n.jpg) <br>
-Bild-2 <br>
+uppsvällder led, även nod<br>
 ![Hundäxing](http://c8.staticflickr.com/8/7212/27125648535_0b8972d883_n.jpg) <br>
 
 ***
