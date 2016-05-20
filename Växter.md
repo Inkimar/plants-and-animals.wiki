@@ -25,24 +25,24 @@
 
 ## Second list ( 2016-05-19)
 
-1. Hundäxing (**lat. Dactylis**), gräs
-2. Ryssgube (**lat. Bunias orientalis**)
-3. sommargyllen (**lat. Barbarea vulgaris **)
-4. Hundkex (**lat. Anthriscus sylvestris **)
-5. Spansk körvel (**lat. Myrrhis odorata **)
-6. Gullviva (**lat. Primula veris **)
+1. Hundäxing (**Dactylis**), gräs
+2. Ryssgube (**Bunias orientalis**)
+3. sommargyllen (**Barbarea vulgaris **)
+4. Hundkex (**Anthriscus sylvestris **)
+5. Spansk körvel (**Myrrhis odorata **)
+6. Gullviva (**Primula veris **)
 7. Mistel (**lat. **)
-8. Förgätmigej (**lat. Myosotis scorpioides**)
-9. Familj Rosväxter,  (**lat. Rosa SP**)
-10. Kirskål eller Kärs. (**lat. Aegopodium podagraria**)
-11. Tall (**lat. Pinus sylvestris **)
-12. Alm (**lat. Ulmus glabra**)
-13. Hallon (**lat. Rubus idaeus) **)
-14. Måbär (**lat. Ribes alpinum **)
-15. Berberis (**lat. Ribes alpinum **), värdväxt för svartrost
-16. Stinksyska (**lat. Stachys sylvatica**) - Familj  Kransblommiga växter/ Plisterväxter
-17. Flenört (**lat. Scrophularia nodosa **)
-18. Ramslök (**lat. Allium ursinum **)
+8. Förgätmigej (**Myosotis scorpioides**)
+9. Familj Rosväxter,  (**Rosa SP**)
+10. Kirskål eller Kärs. (**Aegopodium podagraria**)
+11. Tall (**Pinus sylvestris **)
+12. Alm (**Ulmus glabra**)
+13. Hallon (**Rubus idaeus) **)
+14. Måbär (**Ribes alpinum **)
+15. Berberis (**Ribes alpinum **), värdväxt för svartrost
+16. Stinksyska (**Stachys sylvatica**) - Familj  Kransblommiga växter/ Plisterväxter
+17. Flenört (**Scrophularia nodosa **)
+18. Ramslök (**Allium ursinum **)
 
 ***
 
