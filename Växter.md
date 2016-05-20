@@ -25,7 +25,7 @@
 
 ## Second list ( 2016-05-19)
 
-1. hundäxing, gräs
+1. Hundäxing, gräs
 2. Ryssgube
 3. sommargyllen
 4. Hundkex
@@ -240,8 +240,11 @@ Bild-2 <br>
 
 ***
 ## Second list ( 2016-05-19)
-Rossläktet (Rosa)
-[Rossläktet, lat **'Rosa'**] 
+[Hundäxing, lat **'Rosa'**] 
+(https://sv.wikipedia.org/wiki/Hund%C3%A4xing)<br>
+![Rossläktet](http://c1.staticflickr.com/8/7033/26520090064_0f140819ac_n.jpg) <br>
+
+***
+[Hundäxing, lat **'Rosa'**] 
 (https://sv.wikipedia.org/wiki/Rossl%C3%A4ktet)<br>
-Bild-1 <br>
 ![Rossläktet](http://c6.staticflickr.com/8/7110/27125645485_d962597a84_n.jpg) <br>
