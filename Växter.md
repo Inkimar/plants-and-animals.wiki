@@ -246,7 +246,7 @@ Hundäxing ( Poaceae)  har en fram- och en bak-sida. långsmala blad, ett blad f
 ![Hundäxing](http://c1.staticflickr.com/8/7033/26520090064_0f140819ac_n.jpg) <br>
 den vita hinnan kallas 'snärp' <br>
 ![Hundäxing](http://c7.staticflickr.com/8/7696/26520089854_f22b65b202_n.jpg) <br>
-uppsvällder led, även nod<br>
+uppsvälld led, även nod<br>
 ![Hundäxing](http://c8.staticflickr.com/8/7212/27125648535_0b8972d883_n.jpg) <br>
 
 ***
