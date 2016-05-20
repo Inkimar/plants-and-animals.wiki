@@ -67,6 +67,7 @@
 * Flavum = Yellow
 * Viride = Green
 * Poaceae = gräs
+* Sylvestris = skog
 
 
 ***
