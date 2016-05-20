@@ -1,4 +1,4 @@
-private course-notes from the course [Svenska djur och växter, orienteringskurs, 7.5 hp](https://sisu.it.su.se/search/info/BL1008)
+private course-notes from the course [Svenska djur och växter, orienteringskurs, 7.5 hp](https://sisu.it.su.se/search/info/BL1008) <br>
 [Schedule 2016](http://www.big.su.se/_html/utbildningar/schema/gk/ok_svenskadjur_v16.htm)
 
 ****
