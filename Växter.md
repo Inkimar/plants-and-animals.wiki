@@ -307,6 +307,11 @@ uppsvälld led, även nod<br>
 ![Hundäxing](http://c8.staticflickr.com/8/7212/27125648535_0b8972d883_n.jpg) <br>
 
 ***
+[Ryssgubbe, lat **'Bunias orientalis)'**] 
+(https://sv.wikipedia.org/wiki/Ryssgubbe)<br>
+![Ryssgubbe](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Bunias_orientalis_Ukonpalko_VI08_C_H4938.jpg/452px-Bunias_orientalis_Ukonpalko_VI08_C_H4938.jpg) <br>
+
+***
 [Rossläktet, lat **'Rosa'**] 
 (https://sv.wikipedia.org/wiki/Rossl%C3%A4ktet)<br>
 ![Rossläktet](http://c6.staticflickr.com/8/7110/27125645485_d962597a84_n.jpg) <br>
