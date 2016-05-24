@@ -73,14 +73,25 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 
 1. [Smultron, lat 'Fragaria vesca' - Rosväxt ] 
 (https://sv.wikipedia.org/wiki/Smultron)
+Familj Rosväxter ( lat'Rosaceae')
 2. [Liljekonvalj, lat 'Convallaria majalis']
 (https://sv.wikipedia.org/wiki/Liljekonvalj) 
 Liljekonvalj är fridlyst på vissa platser i landet
 3. [Vitklöver, lat 'Trifolium repens']
 (https://sv.wikipedia.org/wiki/Vitkl%C3%B6ver) 
-Familj ärtväxter ( lat 'Fabaceae') 
-4. [Kråkvicker , lat 'Vicia cracca)' ] (https://sv.wikipedia.org/wiki/Kr%C3%A5kvicker)
-Familj ärtväxter ( lat 'Fabaceae') 
+Familj ärtväxter (lat 'Fabaceae') 
+4. [Kråkvicker , lat 'Vicia cracca' ] 
+(https://sv.wikipedia.org/wiki/Kr%C3%A5kvicker)
+Familj ärtväxter (lat 'Fabaceae') 
+5. [Daggkåpa, lat 'Alchemilla vulgaris L'] 
+(https://sv.wikipedia.org/wiki/Daggk%C3%A5pa)
+Familj Rosväxter (lat 'Rosaceae')
+6. [Ängsviol, lat 'Viola canina']
+(https://sv.wikipedia.org/wiki/%C3%84ngsviol)
+Familj Violväxter (lat 'Violaceae')
+7. [Gökärt, lat 'Lathyrus linifolius']
+(https://sv.wikipedia.org/wiki/G%C3%B6k%C3%A4rt)
+Familj ärtväxter (lat 'Fabaceae') 
 
 
 ***
