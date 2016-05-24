@@ -407,7 +407,7 @@ Skott med kottar
 Blommor
 ![x](https://upload.wikimedia.org/wikipedia/commons/b/bc/Ribes_alpinum.jpeg) <br>
 Bär
-![x](https://commons.wikimedia.org/wiki/File:Ribes_alpinum_-_berries_%28aka%29.jpg) <br>
+![x](https://upload.wikimedia.org/wikipedia/commons/b/bc/Ribes_alpinum.jpeg) <br>
 
 ***
 [Berberis, lat **'Ribes alpinum'**] 
