@@ -319,7 +319,7 @@ uppsvälld led, även nod<br>
 ***
 [Hundkäx, lat **'Anthriscus sylvestris)'**] 
 (https://sv.wikipedia.org/wiki/Hundk%C3%A4x)<br>
-![Hundkäx](https://upload.wikimedia.org/wikipedia/commons/b/b4/Anthriscus_sylvestris_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-162.jpgg) <br>
+![Hundkäx](https://upload.wikimedia.org/wikipedia/commons/b/b4/Anthriscus_sylvestris_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-162.jpg) <br>
 
 ***
 [Rossläktet, lat **'Rosa'**] 
