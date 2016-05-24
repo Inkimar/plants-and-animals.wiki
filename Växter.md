@@ -49,13 +49,20 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 18. Ramslök (**Allium ursinum**)
 
 ***
-## third list ( 2016-05-24)
+## third list ( 2016-05-24, tisdagkväll)
+var ? Ekebysjön. Samling ”Bråvallavägen” kl. 18.00. Roslagsbanan fån Östra station kl. 17.49 <br>
 
 ***
-## fourth list ( 2016-05-xx)
+## fourth list ( 2016-05-28, lördag klockan 10 buss från Slussen )
+Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 
 ***
-## fifth list ( 2016-05-xx)
+## fifth list ( 2016-05-31, Samling Björkhage klockan 18  )
+Var ? Björkhagen. Samling vid T-stationen kl. 18.00  <br>
+
+## Tenta
+1. To 2/6    Tenta blomväxter
+2. To 9/6    Omtenta växter
 
 ## Not on list (2016-05-24).
 **Chaerophyllum** <br>
@@ -69,7 +76,7 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 
 ![midsommarblomster](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Geranium_sylvaticum.JPG/320px-Geranium_sylvaticum.JPG)
 
-**2016-05-24**
+## Lista med Tove,  (2016-05-24)
 
 1. [Smultron, lat 'Fragaria vesca' - Rosväxt ] 
 (https://sv.wikipedia.org/wiki/Smultron)
