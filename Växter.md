@@ -397,7 +397,7 @@ Skott med kottar
 ![x](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Camperdown_Elm_Prospect_Park_Brooklyn.jpg/800px-Camperdown_Elm_Prospect_Park_Brooklyn.jpg) <br>
 
 ***
-[Hallon], lat **'Rubus idaeus'**] 
+[Hallon, lat **'Rubus idaeus'**] 
 (https://sv.wikipedia.org/wiki/Hallon)<br>
 ![x](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Wild_Rubus_idaeus.jpg/800px-Wild_Rubus_idaeus.jpg) <br>
 
