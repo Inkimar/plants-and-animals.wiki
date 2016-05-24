@@ -29,7 +29,7 @@ Var? Vid universitetet, förbi nrm, upp till tunnelbanan.
 ## Second list ( 2016-05-19)
 var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 
-1. Hundäxing (**Dactylis**), gräs
+1. Hundäxing (**Dactylis**), gräs ( gräs är familjen **Poaceae** )
 2. Ryssgube (**Bunias orientalis**)
 3. sommargyllen (**Barbarea vulgaris**)
 4. Hundkex (**Anthriscus sylvestris**), ( flockblommiga växter , lat **Apiaceae** ).
@@ -69,10 +69,23 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 
 ![midsommarblomster](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Geranium_sylvaticum.JPG/320px-Geranium_sylvaticum.JPG)
 
+2016-05-24
+1. [Smultron, lat 'Fragaria vesca' - Rosväxt ] 
+(https://sv.wikipedia.org/wiki/Smultron)
+2. [Liljekonvalj, lat 'Convallaria majalis']
+(https://sv.wikipedia.org/wiki/Liljekonvalj) 
+Liljekonvalj är fridlyst på vissa platser i landet
+3. [Vitklöver, lat 'Trifolium repens']
+(https://sv.wikipedia.org/wiki/Vitkl%C3%B6ver) 
+
+
 ***
 ## Some trees
 1. Tall "barren sitter två och två " [Tall, lat 'Pinus sylvestris'] (https://sv.wikipedia.org/wiki/Tall)
 2. [Gran, lat 'Picea abies'](https://sv.wikipedia.org/wiki/Gran)
+3. Ask
+4. Hassel
+5. Alm
 
 
 ***
