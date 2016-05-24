@@ -377,13 +377,56 @@ Förgätmigejsläktet, lat. Myosotis <br>
 ***
 [Kirskål (eller Kärs), lat **'Aegopodium podagraria'**] 
 (https://sv.wikipedia.org/wiki/Kirsk%C3%A5l)<br>
-Bild-1
+Kirskål blad
 ![Kirskål blad](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Aegopodium_podagraria1_ies.jpg/685px-Aegopodium_podagraria1_ies.jpg) <br>
-Bild-2
+Kirskål blomma
 ![Kirskål blomma](https://upload.wikimedia.org/wikipedia/commons/2/22/Aegopodium_podagraria.jpg) <br>
 
 
 ***
-[x, lat **'Rosa'**] 
-(https://sv.wikipedia.org/wiki/Rossl%C3%A4ktet)<br>
-![x](http://c6.staticflickr.com/8/7110/27125645485_d962597a84_n.jpg) <br>
+[Tall, lat **'Pinus sylvestris'**] 
+(https://sv.wikipedia.org/wiki/Tall)<br>
+Tallar
+![Tall](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Seedtrees_forest.JPG/800px-Seedtrees_forest.JPG) <br>
+Skott med kottar
+![Tall](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Pine_cones_-_Scots_Pine.jpg/627px-Pine_cones_-_Scots_Pine.jpg)
+
+***
+[Alm (skogsalm) , lat **'Ulmus glabra'**] 
+(https://sv.wikipedia.org/wiki/Skogsalm)<br>
+![x](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Camperdown_Elm_Prospect_Park_Brooklyn.jpg/800px-Camperdown_Elm_Prospect_Park_Brooklyn.jpg) <br>
+
+***
+[Hallon], lat **'Rubus idaeus'**] 
+(https://sv.wikipedia.org/wiki/Hallon)<br>
+![x](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Wild_Rubus_idaeus.jpg/800px-Wild_Rubus_idaeus.jpg) <br>
+
+***
+[Måbär, lat **'Ribes alpinum'**] 
+(https://sv.wikipedia.org/wiki/M%C3%A5b%C3%A4r)<br>
+Blommor
+![x](https://upload.wikimedia.org/wikipedia/commons/b/bc/Ribes_alpinum.jpeg) <br>
+Bär
+![x](https://commons.wikimedia.org/wiki/File:Ribes_alpinum_-_berries_%28aka%29.jpg) <br>
+
+***
+[Berberis, lat **'Ribes alpinum'**] 
+(https://sv.wikipedia.org/wiki/Berberis)<br>
+![x](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Berberis_vulgaris_5877.jpg/800px-Berberis_vulgaris_5877.jpg) <br>
+
+***
+[Stinksyska, lat **'Stachys sylvatica'**] 
+(https://sv.wikipedia.org/wiki/Stinksyska)<br>
+![x](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Stachys_sylvatica_-_mets-n%C3%B5ian%C3%B5ges.jpg/400px-Stachys_sylvatica_-_mets-n%C3%B5ian%C3%B5ges.jpg) <br>
+
+***
+[Flenört, lat **'Scrophularia nodosa'**] 
+(https://sv.wikipedia.org/wiki/Flen%C3%B6rt)<br>
+![x](https://upload.wikimedia.org/wikipedia/commons/c/cc/Scrophularia_nodosa1.jpg) <br>
+![x](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Flen%C3%B6rt_n%C3%A4rbild.jpg/481px-Flen%C3%B6rt_n%C3%A4rbild.jpg) <br>
+
+***
+[Ramslök , lat **'Allium ursinum'**] 
+(https://sv.wikipedia.org/wiki/Ramsl%C3%B6k)<br>
+![x](https://upload.wikimedia.org/wikipedia/commons/8/8b/Allium_ursinum0.jpg) <br>
+
