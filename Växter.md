@@ -53,7 +53,7 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 var ? Ekebysjön. Samling ”Bråvallavägen” kl. 18.00. Roslagsbanan fån Östra station kl. 17.49 <br>
 
 ***
-## fourth list ( 2016-05-28, lördag klockan 10 buss från Slussen )
+## fourth list ( 2016-05-28, avresa lördag kl. 10)
 Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 
 ***
