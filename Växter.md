@@ -32,7 +32,7 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 1. Hundäxing (**Dactylis**), gräs ( gräs är familjen **Poaceae** )
 2. Ryssgubbe (**Bunias orientalis**)
 3. sommargyllen (**Barbarea vulgaris**)
-4. Hundkex (**Anthriscus sylvestris**), ( flockblommiga växter , lat **Apiaceae** ).
+4. Hundkäx (**Anthriscus sylvestris**), ( flockblommiga växter , lat **Apiaceae** ).
 5. Spansk körvel (**Myrrhis odorata**)
 6. Gullviva (**Primula veris**)
 7. Mistel
@@ -315,6 +315,11 @@ uppsvälld led, även nod<br>
 [Sommargyllen , lat **'Barbarea vulgaris)'**] 
 (https://sv.wikipedia.org/wiki/Sommargyllen)<br>
 ![Sommargyllen](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Barbarea_vulgaris1.jpg/800px-Barbarea_vulgaris1.jpg) <br>
+
+***
+[Hundkäx, lat **'Anthriscus sylvestris)'**] 
+(https://sv.wikipedia.org/wiki/Hundk%C3%A4x)<br>
+![Hundkäx](https://upload.wikimedia.org/wikipedia/commons/b/b4/Anthriscus_sylvestris_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-162.jpgg) <br>
 
 ***
 [Rossläktet, lat **'Rosa'**] 
