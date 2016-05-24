@@ -404,9 +404,9 @@ Skott med kottar
 ***
 [Måbär, lat **'Ribes alpinum'**] 
 (https://sv.wikipedia.org/wiki/M%C3%A5b%C3%A4r)<br>
-Blommor
+Blommor <br>
 ![x](https://upload.wikimedia.org/wikipedia/commons/b/bc/Ribes_alpinum.jpeg) <br>
-Bär
+Bär <br>
 ![x](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ribes_alpinum_-_berries_%28aka%29.jpg/615px-Ribes_alpinum_-_berries_%28aka%29.jpg) <br>
 
 ***
