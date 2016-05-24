@@ -53,15 +53,15 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 var ? Ekebysjön. Samling ”Bråvallavägen” kl. 18.00. Roslagsbanan fån Östra station kl. 17.49 <br>
 
 ***
-## fourth list ( 2016-05-28, avresa lördag kl. 10)
+## fourth list (2016-05-28, avresa lördag kl. 10)
 Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 
 ***
-## fifth list ( 2016-05-31, Samling Björkhage klockan 18  )
+## fifth list (2016-05-31, Samling Björkhagen kl 18)
 Var ? Björkhagen. Samling vid T-stationen kl. 18.00  <br>
 
 ## Tenta
-1. To 2/6    Tenta blomväxter
+1. *To 2/6*    Tenta blomväxter
 2. To 9/6    Omtenta växter
 
 ## Not on list (2016-05-24).
