@@ -69,7 +69,8 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 
 ![midsommarblomster](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Geranium_sylvaticum.JPG/320px-Geranium_sylvaticum.JPG)
 
-2016-05-24
+**2016-05-24**
+
 1. [Smultron, lat 'Fragaria vesca' - Rosväxt ] 
 (https://sv.wikipedia.org/wiki/Smultron)
 2. [Liljekonvalj, lat 'Convallaria majalis']
