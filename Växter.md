@@ -62,7 +62,7 @@ var ? Ekebysjön. Samling ”Bråvallavägen” kl. 18.00. Roslagsbanan fån Ös
 8. Glasbjörk
 9. Ormbär
 10. Bergsslok, Gräs
-11. Vårfryle,
+11. Vårfryle, tågväxt
 12. Syren
 13. Kummin
 14. Daggkåpa
