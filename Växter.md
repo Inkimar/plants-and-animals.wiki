@@ -353,6 +353,27 @@ Familj  flockblommiga växter , lat Apiaceae <br>
 (https://sv.wikipedia.org/wiki/Spansk_k%C3%B6rvel)<br>
 ![Spansk körvel](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Illustration_Myrrhis_odorata0.jpg/344px-Illustration_Myrrhis_odorata0.jpg) <br>
 
+***
+[Gullviva , lat **'Primula veris'**] 
+(https://sv.wikipedia.org/wiki/Gullviva)<br>
+![Gullviva](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Gullviva.jpg/402px-Gullviva.jpg) <br>
+
+***
+[Mistel, lat **'Rosa'**] 
+(https://sv.wikipedia.org/wiki/Mistel)<br>
+![Mistel](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/MistletoeInSilverBirch.jpg/486px-MistletoeInSilverBirch.jpg) <br>
+
+***
+[x, lat **'Rosa'**] 
+(https://sv.wikipedia.org/wiki/Rossl%C3%A4ktet)<br>
+![x](http://c6.staticflickr.com/8/7110/27125645485_d962597a84_n.jpg) <br>
+
+***
+[x, lat **'Rosa'**] 
+(https://sv.wikipedia.org/wiki/Rossl%C3%A4ktet)<br>
+![x](http://c6.staticflickr.com/8/7110/27125645485_d962597a84_n.jpg) <br>
+
+
 
 ***
 [Rossläktet, lat **'Rosa'**] 
