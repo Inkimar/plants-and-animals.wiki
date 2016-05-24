@@ -1,6 +1,8 @@
 # Växter
 
 ## First list ( 2016-05-12) .... more lists will come .
+Var? Vid universitetet, förbi nrm, upp till tunnelbanan.
+
 1. Hästkastanj
 2. Ek 
 3. Lönn
@@ -25,11 +27,12 @@
 
 ****
 ## Second list ( 2016-05-19)
+var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 
 1. Hundäxing (**Dactylis**), gräs
 2. Ryssgube (**Bunias orientalis**)
 3. sommargyllen (**Barbarea vulgaris**)
-4. Hundkex (**Anthriscus sylvestris**)
+4. Hundkex (**Anthriscus sylvestris**), ( flockblommiga växter , lat **Apiaceae** ).
 5. Spansk körvel (**Myrrhis odorata**)
 6. Gullviva (**Primula veris**)
 7. Mistel
