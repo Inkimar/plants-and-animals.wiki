@@ -312,6 +312,11 @@ uppsvälld led, även nod<br>
 ![Ryssgubbe](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Bunias_orientalis_Ukonpalko_VI08_C_H4938.jpg/452px-Bunias_orientalis_Ukonpalko_VI08_C_H4938.jpg) <br>
 
 ***
+[Sommargyllen , lat **'Barbarea vulgaris)'**] 
+(https://sv.wikipedia.org/wiki/Sommargyllen)<br>
+![Sommargyllen](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Barbarea_vulgaris1.jpg/800px-Barbarea_vulgaris1.jpg) <br>
+
+***
 [Rossläktet, lat **'Rosa'**] 
 (https://sv.wikipedia.org/wiki/Rossl%C3%A4ktet)<br>
 ![Rossläktet](http://c6.staticflickr.com/8/7110/27125645485_d962597a84_n.jpg) <br>
