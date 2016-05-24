@@ -30,7 +30,7 @@ Var? Vid universitetet, förbi nrm, upp till tunnelbanan.
 var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 
 1. Hundäxing (**Dactylis**), gräs ( gräs är familjen **Poaceae** )
-2. Ryssgube (**Bunias orientalis**)
+2. Ryssgubbe (**Bunias orientalis**)
 3. sommargyllen (**Barbarea vulgaris**)
 4. Hundkex (**Anthriscus sylvestris**), ( flockblommiga växter , lat **Apiaceae** ).
 5. Spansk körvel (**Myrrhis odorata**)
