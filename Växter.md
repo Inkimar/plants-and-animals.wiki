@@ -78,6 +78,9 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 Liljekonvalj är fridlyst på vissa platser i landet
 3. [Vitklöver, lat 'Trifolium repens']
 (https://sv.wikipedia.org/wiki/Vitkl%C3%B6ver) 
+Familj ärtväxter ( lat 'Fabaceae') 
+4. [Kråkvicker , lat 'Vicia cracca)' ] (https://sv.wikipedia.org/wiki/Kr%C3%A5kvicker)
+Familj ärtväxter ( lat 'Fabaceae') 
 
 
 ***
