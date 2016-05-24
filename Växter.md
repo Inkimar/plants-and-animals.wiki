@@ -1,6 +1,6 @@
 # Växter
 
-## First list ( 2016-05-12) .... more lists will come .
+## 1st. list (2016-05-12)
 Var? Vid universitetet, förbi nrm, upp till tunnelbanan.
 
 1. Hästkastanj
@@ -26,7 +26,7 @@ Var? Vid universitetet, förbi nrm, upp till tunnelbanan.
 21. Penningört
 
 ****
-## Second list ( 2016-05-19)
+## 2nd. list (2016-05-19)
 var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 
 1. Hundäxing (**Dactylis**), gräs ( gräs är familjen **Poaceae** )
@@ -51,6 +51,31 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 ***
 ## third list ( 2016-05-24, tisdagkväll)
 var ? Ekebysjön. Samling ”Bråvallavägen” kl. 18.00. Roslagsbanan fån Östra station kl. 17.49 <br>
+
+1. Åkerfräken
+2. Gökärt
+3. Humleblomster
+4. Viol (kunna släktet)
+5. Örnbräken
+6. Midsommarblomster
+7. Kabbeleka
+8. Glasbjörk
+9. Ormbär
+10. Bergsslok, Gräs
+11. Vårfryle,
+12. Syren
+13. Kummin
+14. Daggkåpa
+15. Slingor ( vattenväxt )
+16. Lundgröe, Gräs
+17. Asp
+18. Ängskavle, Gräs
+19. Häckvicker, ärtväxt
+20. Ängssyra
+21. Liljekonvalj
+22. Getrams
+
+
 
 ***
 ## fourth list (2016-05-28, avresa lördag kl. 10)
