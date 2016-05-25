@@ -11,7 +11,7 @@ Var? Vid universitetet, förbi nrm, upp till tunnelbanan.
 6. Hägg
 7. Maskros 
 8. Tusensköna
-9. Skelört(Schelört)
+9. Skelört
 10. Jordreva 
 11. Nagelört 
 12. Mandelblom
@@ -31,7 +31,7 @@ var ? över bron ( roslagsbanan) ned mot brunnsviken ( drygt 200 meter )
 
 1. Hundäxing (**Dactylis**), gräs ( gräs är familjen **Poaceae** )
 2. Ryssgubbe (**Bunias orientalis**)
-3. sommargyllen (**Barbarea vulgaris**)
+3. Sommargyllen (**Barbarea vulgaris**)
 4. Hundkäx (**Anthriscus sylvestris**), ( flockblommiga växter , lat **Apiaceae** ).
 5. Spansk körvel (**Myrrhis odorata**)
 6. Gullviva (**Primula veris**)
@@ -56,7 +56,7 @@ var ? Ekebysjön. Samling ”Bråvallavägen” kl. 18.00. Roslagsbanan fån Ös
 2. Gökärt
 3. Humleblomster
 4. Viol (kunna släktet)
-5. Örnbräken
+5. Örnbräken, ormbunke
 6. Midsommarblomster
 7. Kabbeleka
 8. Glasbjörk
