@@ -228,14 +228,7 @@ Löv <br>
 ![Skelört](http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj9.jpg) <br>
 Löv <br>
 ![Skelört](http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj6.jpg) <br>
-
-***
-[Skelört, lat **'Art: Chelidonium majus'**]
-(http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj.html)<br>
-![Skelört](http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj9.jpg) <br>
-Löv <br>
-![Skelört](http://linnaeus.nrm.se/flora/di/papavera/cheli/chelmaj6.jpg) <br>
-
+.
 ***
 [Jordreva, lat **'Art: Glechoma hederacea L.'**]
 (http://linnaeus.nrm.se/flora/di/lamia/glech/gleched.html)<br>
