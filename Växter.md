@@ -62,18 +62,18 @@ var ? Ekebysjön. Samling ”Bråvallavägen” kl. 18.00. Roslagsbanan fån Ös
 8. Glasbjörk
 9. Ormbär
 10. Bergslok, Gräs
-11. Vårfryle, tågväxt
+11. Vårfryle (Familj = Tågväxter, Juncaceae)
 12. Syren
-13. Kummin
-14. Daggkåpa
-15. Slingor ( vattenväxt )
-16. Lundgröe, Gräs
-17. Asp
-18. Ängskavle, Gräs
-19. Häckvicker, ärtväxt
-20. Ängssyra
-21. Liljekonvalj
-22. Getrams
+13. Kummin (Familj Flockblommiga, apiaceae)
+14. Daggkåpa (Familj = Rosväxter )
+15. Slingor (vattenväxt,Familj = Slingeväxter, Haloragaceae )
+16. Lundgröe (Familj = Gräs, Poaceae )
+17. Asp (Familj = Videväxter, Salicaceae )
+18. Ängskavle (Familj = Gräs, Poaceae )
+19. Häckvicker (Familj = ärtväxter, Fabaceae)
+20. Ängssyra (Familj = Slideväxter, Polygonaceae)
+21. Liljekonvalj (Familj =Konvaljväxter, Convallariaceae)
+22. Getrams(Familj = Sparrisväxter,Asparagaceae)
 
 
 
