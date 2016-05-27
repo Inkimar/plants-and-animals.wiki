@@ -1,7 +1,8 @@
 # Växter
 
 ## hjärtblad.
-[Hjärtblad](https://sv.m.wikipedia.org/wiki/Hj%C3%A4rtblad)
+[Hjärtblad](https://sv.m.wikipedia.org/wiki/Hj%C3%A4rtblad) <br>
+"det första blad som utvecklas ur grodden"
 
 1. Tvåhjärtbladiga [dikotyledoner](https://sv.m.wikipedia.org/wiki/Tv%C3%A5hj%C3%A4rtbladiga_v%C3%A4xter)
 2. Enhjärtbladiga växterna [monokotyledoner](https://sv.m.wikipedia.org/wiki/Enhj%C3%A4rtbladiga_v%C3%A4xter)
@@ -430,4 +431,3 @@ Bär <br>
 [Ramslök , lat **'Allium ursinum'**] 
 (https://sv.wikipedia.org/wiki/Ramsl%C3%B6k)<br>
 ![x](https://upload.wikimedia.org/wikipedia/commons/8/8b/Allium_ursinum0.jpg) <br>
-
