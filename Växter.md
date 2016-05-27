@@ -1,5 +1,11 @@
 # Växter
 
+## hjärtblad.
+[Hjärtblad](https://sv.m.wikipedia.org/wiki/Hj%C3%A4rtblad)
+
+1. Tvåhjärtbladiga [dikotyledoner](https://sv.m.wikipedia.org/wiki/Tv%C3%A5hj%C3%A4rtbladiga_v%C3%A4xter)
+2. Enhjärtbladiga växterna [monokotyledoner](https://sv.m.wikipedia.org/wiki/Enhj%C3%A4rtbladiga_v%C3%A4xter)
+
 ## 1st. list (2016-05-12)
 Var? Vid universitetet, förbi nrm, upp till tunnelbanan.
 
