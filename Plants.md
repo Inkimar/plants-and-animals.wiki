@@ -87,6 +87,40 @@ var ? Ekebysjön. Samling ”Bråvallavägen” kl. 18.00. Roslagsbanan fån Ös
 ## fourth list (2016-05-28, avresa lördag kl. 10)
 Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 
+1. Groblad
+2. Älggräs eller Älgört
+3. Fårsvingel (Gräs, *lat. Poaceae*)
+4. Kruståtel
+5. Blåbär
+6. Lingon
+7. Ljung
+8. Rönn
+9. Pors
+10. Al
+11. Starrsläktet (*lat. Carex*)
+12. Hassel
+13. Blåsuga
+14. Blåsippa
+15. "Natt och Dag" (eller Lundkovall, *lat. Melampyrum nemorosum*)
+16. Teveronika (*lat. Veronica chamaedrys*)
+17. Skogstry (buske *lat. Lonicera xylosteum*)
+18. Träjon ( ormbunkeväxter )
+19. Sälg
+20. not int list -> Olvon
+21. Majsmörblomma (*lat. Ranunculus auricomus*)
+22. Bergsyra (*lat. Rumex acetosella*)
+23. Tjärblomster (*lat. Silene viscaria*)
+24. Kärleksört ( Fetbladsväxt, *lat. Hylotelephium telephium*)
+25. Ask
+26. En
+27. Svinmålla
+28. Stormåra(*lat. Galium album* -är en flerårig ört tillhörande familjen måreväxter.)
+29. Brudbröd (*lat. Filipendula vulgaris*) 
+30. Trolldruva (*lat. Actaea spicata*)
+31. Sjöfräken (*lat. Equisetum fluviatile*)
+32. Stenbär  (*lat. Rubus saxatilis* -är en ört i hallonsläktet)
+33. Knapptåg (*lat Juncus conglomeratus* är en flerårig ört tillhörande familjen tågväxter. )
+ 
 ***
 ## fifth list (2016-05-31, Samling Björkhagen kl 18)
 Var ? Björkhagen. Samling vid T-stationen kl. 18.00  <br>
