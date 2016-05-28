@@ -106,14 +106,14 @@ Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 17. Skogstry (buske *lat. Lonicera xylosteum*)
 18. Träjon ( ormbunkeväxter )
 19. Sälg
-20. not int list -> Olvon
+20. not in list -> Olvon
 21. Majsmörblomma (*lat. Ranunculus auricomus*)
 22. Bergsyra (*lat. Rumex acetosella*)
 23. Tjärblomster (*lat. Silene viscaria*)
 24. Kärleksört ( Fetbladsväxt, *lat. Hylotelephium telephium*)
 25. Ask
 26. En
-27. Svinmålla
+27. Svinmålla (sett som ogräs, *lat. Chenopodium album*)
 28. Stormåra(*lat. Galium album* -är en flerårig ört tillhörande familjen måreväxter.)
 29. Brudbröd (*lat. Filipendula vulgaris*) 
 30. Trolldruva (*lat. Actaea spicata*)
