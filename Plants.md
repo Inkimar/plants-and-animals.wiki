@@ -671,9 +671,17 @@ Bild blad <br>
 
 ***
 Pors (i familjen Ljungväxter)<br>
+"*är en låg buske som blir 50-100 centimeter hög.*" källa wikipedia <br>
 [Pors , lat **'Myrica gale'**] 
 (https://sv.wikipedia.org/wiki/Pors)<br>
 Bild-1 <br>
 ![Pors](http://linnaeus.nrm.se/flora/di/myrica/myric/myrigal8.jpg) <br>
 Bild-2 <br>
 ![Pors](https://upload.wikimedia.org/wikipedia/commons/b/ba/Myrica-gale-hunlig.JPG) <br>
+
+***
+Al - Klibbal vanligast i Stockholm (i familjen björkväxter)<br>
+[Al , lat **'Alnus glutinosa'**] 
+(https://sv.wikipedia.org/wiki/Klibbal)<br>
+Bild, se blad <br>
+![Al](http://linnaeus.nrm.se/flora/di/betula/alnus/alnuglu12.jpg) <br>
