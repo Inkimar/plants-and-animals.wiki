@@ -1,8 +1,8 @@
 TRÄD:
 
 Kinesträdsväxter    
-    Hästkastanj
-    Lönn
+Hästkastanj
+Lönn
 
 Bokväxter
     Ek
