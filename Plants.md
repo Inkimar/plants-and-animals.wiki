@@ -826,3 +826,13 @@ Bild  <br>
 ![Brudbröd](http://linnaeus.nrm.se/flora/di/rosa/filip/filivul9.jpg) <br>
 Bild  <br>
 ![Brudbröd](http://linnaeus.nrm.se/flora/di/rosa/filip/filivul6.jpg) <br>
+
+***
+Trolldruva (familjen ranunkelväxter )<br>
+"är en flerårig **ört** som kan bli upp till **sju decimeter hög**. Stjälken är ogrenad och har strödda, mörkgröna, flera gånger pardelade blad med sågade småblad. " Källa Virtuella floran <br>
+[Trolldruva, lat **'Actaea spicata'**] 
+(https://sv.wikipedia.org/wiki/Trolldruva)<br>
+Bild blomma <br>
+![Trolldruva](http://linnaeus.nrm.se/flora/di/ranuncula/actae/actaspi4.jpg) <br>
+Bild bär <br>
+![Trolldruva](http://linnaeus.nrm.se/flora/di/ranuncula/actae/actaspi8.jpg) <br>
