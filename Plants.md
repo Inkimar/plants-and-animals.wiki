@@ -747,3 +747,10 @@ Träjon - (Familj Träjonväxter, Dryopteridaceae)<br>
 (https://sv.wikipedia.org/wiki/Tr%C3%A4jon)<br>
 Bild <br>
 ![Träjon](http://linnaeus.nrm.se/flora/orm/polypodia/dryop/dryofil1.jpg) <br>
+
+***
+Sälg - (familjen videväxter.)<br>
+[Sälg, lat **'Salix caprea'**] 
+(https://sv.wikipedia.org/wiki/S%C3%A4lg)<br>
+Bild <br>
+![Sälg](http://linnaeus.nrm.se/flora/di/salica/salix/salicap13.jpg) <br>
