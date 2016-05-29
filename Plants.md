@@ -540,3 +540,15 @@ Syren , i familjen syrenväxter.<br>
 [Syren, lat **'Syringa vulgaris'**] 
 (https://sv.wikipedia.org/wiki/Syrene)<br>
 ![Syren](http://linnaeus.nrm.se/flora/di/olea/syrin/syrivul13.jpg) <br>
+
+***
+Kummin ,  familjen flockblommiga växter.<br>
+[Kummin, lat **'Carum carvi'**] 
+(https://sv.wikipedia.org/wiki/Kummin)<br>
+![Kummin](http://linnaeus.nrm.se/flora/di/apia/carum/carucar1.jpg) <br>
+
+***
+Daggkåpa , släktet daggkåpor. <br>
+[Daggkåpa, lat **'Alchemilla vulgaris L'**] 
+(https://sv.wikipedia.org/wiki/Daggk%C3%A5pa)<br>
+![Daggkåpa](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/AlchemillaVulgaris%28Blatt%29.jpg/800px-AlchemillaVulgaris%28Blatt%29.jpg) <br>
