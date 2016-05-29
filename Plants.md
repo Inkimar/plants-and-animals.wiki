@@ -792,3 +792,11 @@ Ask (alltid svarta kottar ? ) - (familjen fetbladsväxter.)<br>
 (https://sv.wikipedia.org/wiki/Ask_%28tr%C3%A4d%29)<br>
 Bild <br>
 ![Ask](http://linnaeus.nrm.se/flora/di/olea/fraxi/fraxexc6.jpg) <br>
+
+***
+En  - ( familjen cypressväxter.)<br>
+"En är oftast en upprätt buske, men den kan också vara trädformad eller krypande." källa Virtuella Floran - 
+[En, lat **'Juniperus communis'**] 
+(https://sv.wikipedia.org/wiki/En)<br>
+Bild <br>
+![En](http://linnaeus.nrm.se/flora/barr/cupressa/junip/junicom14.jpg) <br>
