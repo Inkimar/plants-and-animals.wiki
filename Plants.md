@@ -566,3 +566,10 @@ Lundgröe (Familj = Gräs, Poaceae ) <br>
 [Lundgröe, lat **'Poa nemoralis'**] 
 (https://sv.wikipedia.org/wiki/Lundgr%C3%B6e)<br>
 ![Lundgröe](http://linnaeus.nrm.se/flora/mono/poa/poa/poanem4.jpg) <br>
+
+***
+Asp (Familj = Videväxter, Salicaceae )<br>
+[Asp (, lat **'Populus tremula'**] 
+(https://sv.wikipedia.org/wiki/Asp_%28tr%C3%A4d%29)<br>
+Aspblad, långa bladskaft <br>
+![Asp ](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Aspen-leaves.jpg/727px-Aspen-leaves.jpg) <br>
