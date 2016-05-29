@@ -465,3 +465,10 @@ Bär <br>
 [Ramslök , lat **'Allium ursinum'**] 
 (https://sv.wikipedia.org/wiki/Ramsl%C3%B6k)<br>
 ![x](https://upload.wikimedia.org/wikipedia/commons/8/8b/Allium_ursinum0.jpg) <br>
+
+***
+## Third list ( 2016-05-28)
+Åkerfräken  är en fräkenväxt.
+[Åkerfräken, lat **'Equisetum arvense'**] 
+(https://sv.wikipedia.org/wiki/%C3%85kerfr%C3%A4ken)<br>
+![Åkerfräken](https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Equisetum-arvense-vegetative.JPG/800px-Equisetum-arvense-vegetative.JPG) <br>
