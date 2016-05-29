@@ -724,3 +724,11 @@ Natt och Dag eller Lundkovall  - (Familj Snyltrotsväxter, Orobanchaceae)<br>
 (https://sv.wikipedia.org/wiki/Natt_och_dag_%28v%C3%A4xt%29)<br>
 Bild <br>
 ![Natt och Dag](http://linnaeus.nrm.se/flora/di/scrophularia/melam/melanem8.jpg) <br>
+
+
+***
+Teveronika - (Familj Grobladsväxter, Plantaginaceae)<br>
+[Teveronika, lat **'(Veronica chamaedrys'**] 
+(https://sv.wikipedia.org/wiki/Teveronika)<br>
+Bild <br>
+![Teveronika](http://linnaeus.nrm.se/flora/di/scrophularia/veron/verocha4.jpg) <br>
