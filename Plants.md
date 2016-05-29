@@ -503,3 +503,27 @@ Midsommarblomster eller Skogsnäva, familjen näveväxter.<br>
 [midsommarblomster, lat **'Geranium sylvaticum'**] 
 (https://sv.wikipedia.org/wiki/Midsommarblomster)<br>
 ![midsommarblomster](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Geranium_sylvaticum.JPG/800px-Geranium_sylvaticum.JPG) <br>
+
+***
+Kabbleka eller Kabbeleka<br>
+[Kabbleka, lat **'Caltha palustrisum'**] 
+(https://sv.wikipedia.org/wiki/Kabbleka)<br>
+![Kabbleka](https://upload.wikimedia.org/wikipedia/commons/4/4a/Caltha_palustris0.jpg) <br>
+
+***
+Glasbjörk<br>
+[Glasbjörk, lat **'Betula pubescens'**] 
+(https://sv.wikipedia.org/wiki/Glasbj%C3%B6rk)<br>
+![Glasbjörk](https://upload.wikimedia.org/wikipedia/commons/7/7e/Betula_pubescens_ssp_glutinosa_bluete.jpeg) <br>
+
+***
+Ormbär<br>
+[Ormbär, lat **'Paris quadrifolia'**] 
+(https://sv.wikipedia.org/wiki/Ormb%C3%A4r)<br>
+![Ormbär](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Paris_quadrifolia_2011_G2.jpg/450px-Paris_quadrifolia_2011_G2.jpg) <br>
+
+***
+Bergslok är ett gräs (även kallat slokgräs)<br>
+[Bergslok, lat **'Melica nutans'**] 
+(https://sv.wikipedia.org/wiki/Bergslok)<br>
+![Bergslok](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Melica_nutans.jpg/450px-Melica_nutans.jpg) <br>
