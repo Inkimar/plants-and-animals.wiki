@@ -852,3 +852,11 @@ Stenbär (familjen Rosväxter, Rosaceae)<br>
 (https://sv.wikipedia.org/wiki/Stenb%C3%A4r)<br>
 Bild  <br>
 ![Stenbär](http://linnaeus.nrm.se/flora/di/rosa/rubus/rubusax3.jpg) <br>
+
+***
+Knapptåg (familjen tågväxter.)<br>
+"Blommar mellan juni och juli. Växer i våtmarker, kärr och i vissa strandområden. Bladen liknar strå som vart och ett har 10 till 30 längsgående räfflor." Källa wikipedia <br>
+[Knapptåg, lat **'(Juncus conglomeratu'**] 
+(https://sv.wikipedia.org/wiki/Knappt%C3%A5g)<br>
+Bild  <br>
+![Knapptåg](http://linnaeus.nrm.se/flora/mono/junca/juncu/junccon6.jpg) <br>
