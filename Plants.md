@@ -701,7 +701,6 @@ Hassel - (i familjen björkväxter)<br>
 Bild <br>
 ![Hassel](http://linnaeus.nrm.se/flora/di/coryla/coryl/coryave15.jpg) <br>
 
-
 ***
 Blåsuga - (Kransblommiga växter, Lamiaceae)<br>
 [Blåsuga , lat **'Ajuga pyramidalis'**] 
@@ -715,6 +714,10 @@ Blåsippa - (Ranunkelväxter, Ranunculaceae)<br>
 [Blåsippa , lat **'Anemone hepatica'**] 
 (https://sv.wikipedia.org/wiki/Bl%C3%A5sippa)<br>
 Bild av Blomma<br>
-![Blåsippa](http://linnaeus.nrm.se/flora/di/ranuncula/hepat/hepanob10.jpg) <br>
-Bild av blad<br>
-![Blåsippa](http://linnaeus.nrm.se/flora/di/ranuncula/hepat/hepanob14.jpg) <br>
+
+***
+Natt och Dag eller Lundkovall  - (Familj Snyltrotsväxter, Orobanchaceae)<br>
+[Natt och Dag , lat **'(Melampyrum nemorosum'**] 
+(https://sv.wikipedia.org/wiki/Natt_och_dag_%28v%C3%A4xt%29)<br>
+Bild <br>
+![Natt och Dag](http://linnaeus.nrm.se/flora/di/scrophularia/melam/melanem8.jpg) <br>
