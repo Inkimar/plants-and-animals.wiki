@@ -784,3 +784,11 @@ Kärleksört - (familjen fetbladsväxter.)<br>
 (https://sv.wikipedia.org/wiki/K%C3%A4rleks%C3%B6rt)<br>
 Bild blommmor<br>
 ![Kärleksört](http://linnaeus.nrm.se/flora/di/crassula/sedum/sedutel2.jpg) <br>
+
+***
+Ask (alltid svarta kottar ? ) - (familjen fetbladsväxter.)<br>
+"Ask är ett högväxt träd med stora sammansatta blad. " källa Virtuella Floran - 
+[Ask, lat **'Fraxinus excelsior'**] 
+(https://sv.wikipedia.org/wiki/Ask_%28tr%C3%A4d%29)<br>
+Bild <br>
+![Ask](http://linnaeus.nrm.se/flora/di/olea/fraxi/fraxexc6.jpg) <br>
