@@ -844,3 +844,11 @@ Sjöfräken (familjen fräkenväxter)<br>
 (https://sv.wikipedia.org/wiki/Sj%C3%B6fr%C3%A4ken)<br>
 Bild blomma <br>
 ![Sjöfräken](http://linnaeus.nrm.se/flora/orm/equiseta/equis/equiflu2.jpg) <br>
+
+***
+Stenbär (familjen Rosväxter, Rosaceae)<br>
+"Stenbär är en flerårig ört som kan bli nästan fyra decimeter hög och som bildar långa förgrenade bladiga revor" Källa Virtuella floran <br>
+[Stenbär, lat **'Rubus saxatilis'**] 
+(https://sv.wikipedia.org/wiki/Stenb%C3%A4r<br>
+Bild  <br>
+![Stenbär](http://linnaeus.nrm.se/flora/di/rosa/rubus/rubusax3.jpg) <br>
