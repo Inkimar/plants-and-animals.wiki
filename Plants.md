@@ -468,13 +468,33 @@ Bär <br>
 
 ***
 ## Third list ( 2016-05-28)
-Åkerfräken  är en fräkenväxt.
+Åkerfräken  är en fräkenväxt. <br>
 [Åkerfräken, lat **'Equisetum arvense'**] 
 (https://sv.wikipedia.org/wiki/%C3%85kerfr%C3%A4ken)<br>
 ![Åkerfräken](https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Equisetum-arvense-vegetative.JPG/800px-Equisetum-arvense-vegetative.JPG) <br>
 
 ***
-Åkerfräken, familj ärtväxter.
+Åkerfräken, familj ärtväxter. <br>
 [Gökärt, lat **'Lathyrus linifolius'**] 
 (https://sv.wikipedia.org/wiki/G%C3%B6k%C3%A4rt)<br>
 ![Gökärt](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Lathyrus_linifolius_01.jpg/395px-Lathyrus_linifolius_01.jpg) <br>
+
+***
+Humbleblomster,  familjen rosväxter. <br>
+[Humbleblomster, lat **'Geum rivale'**] 
+(https://sv.wikipedia.org/wiki/Humleblomster)<br>
+![Humbleblomster](https://upload.wikimedia.org/wikipedia/commons/4/42/Geum_rivale1Juan_Sanchez.jpg) <br>
+
+***
+Humbleblomster,  familjen rosväxter. <br>
+[Humbleblomster, lat **'Geum rivale'**] 
+(https://sv.wikipedia.org/wiki/Humleblomster)<br>
+![Humbleblomster](https://upload.wikimedia.org/wikipedia/commons/4/42/Geum_rivale1Juan_Sanchez.jpg) <br>
+
+
+***
+Violsläktet,  ett släkte i familjen violväxter. <br>
+" Vanligen har violer hjärtformade blad och asymmetriska blommor med fyra uppåtriktade kronblad, två på varje sida, och ett bredare som är nedåtriktat. " källa wikipedia <br>
+[Violsläktet, lat **'Viola'**] 
+(https://sv.wikipedia.org/wiki/Violsl%C3%A4ktet)<br>
+![Violsläktet](https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Viola_tricolor_whole.jpg/800px-Viola_tricolor_whole.jpg) <br>
