@@ -732,3 +732,13 @@ Teveronika - (Familj Grobladsväxter, Plantaginaceae)<br>
 (https://sv.wikipedia.org/wiki/Teveronika)<br>
 Bild <br>
 ![Teveronika](http://linnaeus.nrm.se/flora/di/scrophularia/veron/verocha4.jpg) <br>
+
+***
+Skogstry - (Familj Kaprifolväxter, Caprifoliaceaee)<br>
+[Skogstry, lat **'Lonicera xylosteum'**] <br>
+"Skogstry är en medelstor, lövfällande buske med spröda grenar och ljusgrå bark. " källa Virtuella floran <br>
+(https://sv.wikipedia.org/wiki/Skogstry)<br>
+Bild blomma<br>
+![Skogstry](http://linnaeus.nrm.se/flora/di/caprifolia/lonic/lonixyl7.jpg) <br>
+Bild bär<br>
+![Skogstry](http://linnaeus.nrm.se/flora/di/caprifolia/lonic/lonixyl4.jpg) <br>
