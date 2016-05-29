@@ -708,3 +708,13 @@ Blåsuga - (Kransblommiga växter, Lamiaceae)<br>
 (https://sv.wikipedia.org/wiki/Bl%C3%A5suga)<br>
 Bild <br>
 ![Blåsuga](http://linnaeus.nrm.se/flora/di/lamia/ajuga/ajugpyr7.jpg) <br>
+
+***
+Blåsippa - (Ranunkelväxter, Ranunculaceae)<br>
+" Blåsippa är en decimeterhög, flerårig ört med vintergröna treloberade blad och blå blommor. Bladen är stora, något läderartade och mörkgröna med brunviolett undersida." källa virtuella floran - 
+[Blåsippa , lat **'Anemone hepatica'**] 
+(https://sv.wikipedia.org/wiki/Bl%C3%A5sippa)<br>
+Bild av Blomma<br>
+![Blåsippa](http://linnaeus.nrm.se/flora/di/ranuncula/hepat/hepanob10.jpg) <br>
+Bild av blad<br>
+![Blåsippa](http://linnaeus.nrm.se/flora/di/ranuncula/hepat/hepanob14.jpg) <br>
