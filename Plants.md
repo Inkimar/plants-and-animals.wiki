@@ -685,3 +685,18 @@ Al - Klibbal vanligast i Stockholm (i familjen björkväxter)<br>
 (https://sv.wikipedia.org/wiki/Klibbal)<br>
 Bild, se blad <br>
 ![Al](http://linnaeus.nrm.se/flora/di/betula/alnus/alnuglu12.jpg) <br>
+
+
+***
+Starrsläktet (i familjen halvgräs)<br>
+[Starrsläktet , lat **'Carex'**] 
+(https://sv.wikipedia.org/wiki/Starrsl%C3%A4ktet)<br>
+
+
+***
+Hassel - (i familjen björkväxter)<br>
+"Hassel är oftast en stor mångstammig buske, men kan i sällsynta fall bli trädformad. " källa virtuella floran <br>
+[Hassel , lat **'Corylus avellana'**] 
+(https://sv.wikipedia.org/wiki/Hassel)<br>
+Bild <br>
+![Hassel](http://linnaeus.nrm.se/flora/di/coryla/coryl/coryave15.jpg) <br>
