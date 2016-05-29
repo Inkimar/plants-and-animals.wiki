@@ -588,3 +588,9 @@ Häckvicker (Familj = ärtväxter, Fabaceae)<br>
 [Häckvicker , lat **'Vicia sepium'**] 
 (https://sv.wikipedia.org/wiki/H%C3%A4ckvicker)<br>
 ![Asp ](http://linnaeus.nrm.se/flora/di/faba/vicia/vicisep1.jpg) <br>
+
+***
+Ängssyra (Familj = Slideväxter, Polygonaceae)<br>
+[Ängssyra , lat **'Vicia sepium'**] 
+(https://sv.wikipedia.org/wiki/%C3%84ngssyra)<br>
+![Ängssyra](http://linnaeus.nrm.se/flora/di/polygona/rumex/rumeace5.jpg) <br>
