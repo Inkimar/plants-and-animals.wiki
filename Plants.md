@@ -552,3 +552,17 @@ Daggkåpa , släktet daggkåpor. <br>
 [Daggkåpa, lat **'Alchemilla vulgaris L'**] 
 (https://sv.wikipedia.org/wiki/Daggk%C3%A5pa)<br>
 ![Daggkåpa](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/AlchemillaVulgaris%28Blatt%29.jpg/800px-AlchemillaVulgaris%28Blatt%29.jpg) <br>
+
+***
+Slingesläktet ,  familjen slingeväxter. <br>
+" Fleråriga, vattenlevande, kala örter med jordstam." <br>
+[Slingor, lat **'Myriophyllum'**] 
+(https://sv.wikipedia.org/wiki/Slingesl%C3%A4ktet)<br>
+![Slingor](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Myriophyllum_aquaticum_-_side_%28aka%29.jpg/398px-Myriophyllum_aquaticum_-_side_%28aka%29.jpg) <br>
+
+
+***
+Lundgröe (Familj = Gräs, Poaceae ) <br>
+[Lundgröe, lat **'Poa nemoralis'**] 
+(https://sv.wikipedia.org/wiki/Lundgr%C3%B6e)<br>
+![Lundgröe](http://linnaeus.nrm.se/flora/mono/poa/poa/poanem4.jpg) <br>
