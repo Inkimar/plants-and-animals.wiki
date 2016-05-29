@@ -815,3 +815,5 @@ Stormåra  - ( familjen måreväxter. e)<br>
 (https://sv.wikipedia.org/wiki/Storm%C3%A5ra)<br>
 Bild <br>
 ![Stormåra](http://linnaeus.nrm.se/flora/di/rubia/galiu/galialb5.jpg) <br>
+Bild <br>
+![Stormåra](http://linnaeus.nrm.se/flora/di/rubia/galiu/galialb4.jpg) <br>
