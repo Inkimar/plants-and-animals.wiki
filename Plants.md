@@ -617,7 +617,7 @@ Groblad (familjen grobladssläktet)<br>
 ![Groblad](http://linnaeus.nrm.se/flora/di/plantagina/plant/planmaj7.jpg) <br>
 
 ***
-Groblad (familjen grobladssläktet)<br>
-[Groblad , lat **'Plantago major'**] 
-(https://sv.wikipedia.org/wiki/Groblad)<br>
-![Groblad](http://linnaeus.nrm.se/flora/di/plantagina/plant/planmaj7.jpg) <br>
+Älggräs (i familjen rosväxter)<br>
+[Älggräs , lat **'Filipendula ulmaria'**] 
+(https://sv.wikipedia.org/wiki/%C3%84lggr%C3%A4s)<br>
+![Älggräs](http://linnaeus.nrm.se/flora/di/rosa/filip/filiulm4.jpg) <br>
