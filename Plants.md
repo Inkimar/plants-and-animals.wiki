@@ -653,3 +653,9 @@ Bild Lingon blomman <br>
 ![Lingon](http://linnaeus.nrm.se/flora/di/erica/vacci/vaccvit10.jpg) <br>
 Bild Lingon bär <br>
 ![Lingon](http://linnaeus.nrm.se/flora/di/erica/vacci/vaccvit8.jpg) <br>
+
+***
+Ljung (i familjen Ljungväxter)<br>
+[Ljung , lat **'Calluna vulgaris'**] 
+(https://sv.wikipedia.org/wiki/Ljung)<br>
+![Ljung](http://linnaeus.nrm.se/flora/di/erica/callu/callvul13.jpg) <br>
