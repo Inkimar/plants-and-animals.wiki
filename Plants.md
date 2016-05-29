@@ -21,7 +21,7 @@ Var? Vid universitetet, förbi nrm, upp till tunnelbanan.
 9. Skelört
 10. Jordreva 
 11. Nagelört 
-12. Mandelblom
+12. Mandelblomma
 13. Brännäsla 
 14. Vitplister
 15. Vitsippa 
@@ -286,9 +286,9 @@ Bild-2 <br>
 ![Jordreva](http://linnaeus.nrm.se/flora/di/brassica/eroph/eropver1.jpg) <br>
 
 ***
-[Mandelblom, lat **'Art: Saxifraga granulata'**]
+[Mandelblomma, lat **'Art: Saxifraga granulata'**]
 (http://linnaeus.nrm.se/flora/di/saxifraga/saxif/saxigra.html)<br>
-![Mandelblom](http://linnaeus.nrm.se/flora/di/saxifraga/saxif/saxigra5.jpg) <br>
+![Mandelblomma](http://linnaeus.nrm.se/flora/di/saxifraga/saxif/saxigra5.jpg) <br>
 
 ***
 [Brännäsla, lat **'Art: Urtica dioica'**]
