@@ -695,8 +695,16 @@ Starrsläktet (i familjen halvgräs)<br>
 
 ***
 Hassel - (i familjen björkväxter)<br>
-"Hassel är oftast en stor mångstammig buske, men kan i sällsynta fall bli trädformad. " källa virtuella floran <br>
+"Hassel är oftast en stor mångstammig buske, men kan i sällsynta fall bli trädformad. " källa virtuella floran 
 [Hassel , lat **'Corylus avellana'**] 
 (https://sv.wikipedia.org/wiki/Hassel)<br>
 Bild <br>
 ![Hassel](http://linnaeus.nrm.se/flora/di/coryla/coryl/coryave15.jpg) <br>
+
+
+***
+Blåsuga - (Kransblommiga växter, Lamiaceae)<br>
+[Blåsuga , lat **'Ajuga pyramidalis'**] 
+(https://sv.wikipedia.org/wiki/Bl%C3%A5suga)<br>
+Bild <br>
+![Blåsuga](http://linnaeus.nrm.se/flora/di/lamia/ajuga/ajugpyr7.jpg) <br>
