@@ -472,3 +472,9 @@ Bär <br>
 [Åkerfräken, lat **'Equisetum arvense'**] 
 (https://sv.wikipedia.org/wiki/%C3%85kerfr%C3%A4ken)<br>
 ![Åkerfräken](https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Equisetum-arvense-vegetative.JPG/800px-Equisetum-arvense-vegetative.JPG) <br>
+
+***
+Åkerfräken, familj ärtväxter.
+[Gökärt, lat **'Lathyrus linifolius'**] 
+(https://sv.wikipedia.org/wiki/G%C3%B6k%C3%A4rt)<br>
+![Gökärt](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Lathyrus_linifolius_01.jpg/395px-Lathyrus_linifolius_01.jpg) <br>
