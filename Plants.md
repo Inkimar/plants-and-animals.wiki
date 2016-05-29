@@ -836,3 +836,11 @@ Bild blomma <br>
 ![Trolldruva](http://linnaeus.nrm.se/flora/di/ranuncula/actae/actaspi4.jpg) <br>
 Bild bär <br>
 ![Trolldruva](http://linnaeus.nrm.se/flora/di/ranuncula/actae/actaspi8.jpg) <br>
+
+***
+Sjöfräken (familjen fräkenväxter)<br>
+"Sjöfräken växer längs stranden av vattendrag och samlingar av färskvatten." Källa Virtuella floran <br>
+[Sjöfräken, lat **'Actaea spicata'**] 
+(https://sv.wikipedia.org/wiki/Sj%C3%B6fr%C3%A4ken)<br>
+Bild blomma <br>
+![Sjöfräken](http://linnaeus.nrm.se/flora/orm/equiseta/equis/equiflu2.jpg) <br>
