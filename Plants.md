@@ -600,3 +600,9 @@ Liljekonvalj (Familj =Konvaljväxter, Convallariaceae)<br>
 [Liljekonvalj , lat **'Convallaria majalis'**] 
 (https://sv.wikipedia.org/wiki/Liljekonvalj)<br>
 ![Liljekonvalj](http://linnaeus.nrm.se/flora/mono/convallaria/conva/convmaj7.jpg) <br>
+
+***
+Getrams (Familj = Sparrisväxter,Asparagaceae)<br>
+[Getrams , lat **' Polygonatum odoratum'**] 
+(https://sv.wikipedia.org/wiki/Getrams)<br>
+![Getrams](http://linnaeus.nrm.se/flora/mono/convallaria/polyg/polyodo7.jpg) <br>
