@@ -644,3 +644,12 @@ Bild-1 blommor <br>
 ![Blåbär](http://linnaeus.nrm.se/flora/di/erica/vacci/vaccmyr6.jpg) <br>
 Bild-2 Bär <br>
 ![Blåbär](http://linnaeus.nrm.se/flora/di/erica/vacci/vaccmyr11.jpg) <br>
+
+***
+Lingon (Familjen Ljungväxter)<br>
+[Lingon , lat **'Vaccinium vitis-idaea'**] 
+(https://sv.wikipedia.org/wiki/Lingon)<br>
+Bild Lingon blomman <br>
+![Lingon](http://linnaeus.nrm.se/flora/di/erica/vacci/vaccvit10.jpg) <br>
+Bild Lingon bär <br>
+![Lingon](http://linnaeus.nrm.se/flora/di/erica/vacci/vaccvit8.jpg) <br>
