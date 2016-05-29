@@ -800,3 +800,11 @@ En  - ( familjen cypressväxter.)<br>
 (https://sv.wikipedia.org/wiki/En)<br>
 Bild <br>
 ![En](http://linnaeus.nrm.se/flora/barr/cupressa/junip/junicom14.jpg) <br>
+
+***
+Svinmålla  - (Familj Amarantväxter -Amaranthaceae)<br>
+"Stjälken är upprätt, ofta ganska hård och mer eller mindre rödstrimmig. Bladen är variabla i form, men är vanligen trekantiga med glesa tänder och killik bas, " källa Virtuella Floran - 
+[Svinmålla, lat **'Chenopodium album'**] 
+(https://sv.wikipedia.org/wiki/Svinm%C3%A5lla)<br>
+Bild <br>
+![Svinmålla](http://linnaeus.nrm.se/flora/di/chenopodia/cheno/chenalb1.jpg) <br>
