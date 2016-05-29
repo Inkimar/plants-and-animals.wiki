@@ -720,8 +720,7 @@ Bild av löv<br>
 
 ***
 Natt och Dag eller Lundkovall  - (Familj Snyltrotsväxter, Orobanchaceae)<br>
-[Natt och Dag , lat **'(Melampyrum nemorosum'**] 
-(https://sv.wikipedia.org/wiki/Natt_och_dag_%28v%C3%A4xt%29)<br>
+[Natt och Dag , lat **'Melampyrum nemorosum'**] (https://sv.wikipedia.org/wiki/Natt_och_dag_%28v%C3%A4xt%29)<br>
 Bild <br>
 ![Natt och Dag](http://linnaeus.nrm.se/flora/di/scrophularia/melam/melanem8.jpg) <br>
 
@@ -735,9 +734,8 @@ Bild <br>
 
 ***
 Skogstry - (Familj Kaprifolväxter, Caprifoliaceaee)<br>
-[Skogstry, lat **'Lonicera xylosteum'**] <br>
 "Skogstry är en medelstor, lövfällande buske med spröda grenar och ljusgrå bark. " källa Virtuella floran <br>
-(https://sv.wikipedia.org/wiki/Skogstry)<br>
+[Skogstry, lat **'Lonicera xylosteum'**](https://sv.wikipedia.org/wiki/Skogstry)<br>
 Bild blomma<br>
 ![Skogstry](http://linnaeus.nrm.se/flora/di/caprifolia/lonic/lonixyl7.jpg) <br>
 Bild bär<br>
