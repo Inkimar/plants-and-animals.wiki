@@ -748,4 +748,4 @@ Träjon - (Familj Träjonväxter, Dryopteridaceae)<br>
 [Träjon, lat **'Dryopteris filix-mas'**] 
 (https://sv.wikipedia.org/wiki/Tr%C3%A4jon)<br>
 Bild <br>
-![Träjon]http://linnaeus.nrm.se/flora/orm/polypodia/dryop/dryofil1.jpg) <br>
+![Träjon](http://linnaeus.nrm.se/flora/orm/polypodia/dryop/dryofil1.jpg) <br>
