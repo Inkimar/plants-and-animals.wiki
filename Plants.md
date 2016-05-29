@@ -497,3 +497,9 @@ Violsläktet,  ett släkte i familjen violväxter. <br>
 [Örnbräken, lat **'Pteridium aquilinum'**] 
 (https://sv.wikipedia.org/wiki/%C3%96rnbr%C3%A4ken)<br>
 ![Örnbräken](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Adelaarsvaren_plant_Pteridium_aquilinum.jpg/450px-Adelaarsvaren_plant_Pteridium_aquilinum.jpg) <br>
+
+***
+Midsommarblomster eller Skogsnäva, familjen näveväxter.<br>
+[midsommarblomster, lat **'Geranium sylvaticum'**] 
+(https://sv.wikipedia.org/wiki/Midsommarblomster)<br>
+![midsommarblomster](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Geranium_sylvaticum.JPG/800px-Geranium_sylvaticum.JPG) <br>
