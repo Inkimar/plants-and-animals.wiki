@@ -714,6 +714,9 @@ Blåsippa - (Ranunkelväxter, Ranunculaceae)<br>
 [Blåsippa , lat **'Anemone hepatica'**] 
 (https://sv.wikipedia.org/wiki/Bl%C3%A5sippa)<br>
 Bild av Blomma<br>
+![Blåsippa](http://linnaeus.nrm.se/flora/di/ranuncula/hepat/hepanob10.jpg) <br>
+Bild av löv<br>
+![Blåsippa](http://linnaeus.nrm.se/flora/di/ranuncula/hepat/hepanob14.jpg) <br>
 
 ***
 Natt och Dag eller Lundkovall  - (Familj Snyltrotsväxter, Orobanchaceae)<br>
