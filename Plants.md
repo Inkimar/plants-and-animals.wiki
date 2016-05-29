@@ -763,3 +763,24 @@ bild blomma <br>
 ![Majsmörblomma](http://linnaeus.nrm.se/flora/di/ranuncula/ranun/ranuaur2.jpg) <br>
 bild blad <br>
 ![Majsmörblomma](http://linnaeus.nrm.se/flora/di/ranuncula/ranun/ranuaur5.jpg) <br>
+
+***
+Bergsyra - (familjen slideväxter.)<br>
+[Bergsyra, lat **'Rumex acetosella'**] 
+(https://sv.wikipedia.org/wiki/Bergsyra)<br>
+Bild <br>
+![Bergsyra](http://linnaeus.nrm.se/flora/di/polygona/rumex/rumeact3.jpg) <br>
+
+***
+Tjärblomster - (familjen nejlikväxter. )<br>
+[Tjärblomster, lat **'Silene viscaria'**] 
+(https://sv.wikipedia.org/wiki/Tj%C3%A4rblomster)<br>
+Bild <br>
+![Tjärblomster](http://linnaeus.nrm.se/flora/di/caryophylla/lychn/lychvis10.jpg) <br>
+
+***
+Kärleksört - (familjen fetbladsväxter.)<br>
+[Kärleksört, lat **'Hylotelephium telephium'**] 
+(https://sv.wikipedia.org/wiki/K%C3%A4rleks%C3%B6rt)<br>
+Bild blommmor<br>
+![Kärleksört](http://linnaeus.nrm.se/flora/di/crassula/sedum/sedutel2.jpg) <br>
