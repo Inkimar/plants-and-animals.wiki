@@ -515,7 +515,8 @@ Glasbjörk<br>
 [Glasbjörk, lat **'Betula pubescens'**] 
 (https://sv.wikipedia.org/wiki/Glasbj%C3%B6rk)<br>
 ![Glasbjörk](https://upload.wikimedia.org/wikipedia/commons/7/7e/Betula_pubescens_ssp_glutinosa_bluete.jpeg) <br>
-
+Bild-2 <br>
+![Glasbjörk](http://linnaeus.nrm.se/flora/di/betula/betul/betupub4.jpg) <br>
 ***
 Ormbär<br>
 [Ormbär, lat **'Paris quadrifolia'**] 
@@ -527,3 +528,15 @@ Bergslok är ett gräs (även kallat slokgräs)<br>
 [Bergslok, lat **'Melica nutans'**] 
 (https://sv.wikipedia.org/wiki/Bergslok)<br>
 ![Bergslok](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Melica_nutans.jpg/450px-Melica_nutans.jpg) <br>
+
+***
+Vårfryle är en tågväxt <br>
+[Vårfryle, lat **'Luzula pilosa'**] 
+(https://sv.wikipedia.org/wiki/V%C3%A5rfryle)<br>
+![Vårfryle](http://linnaeus.nrm.se/flora/mono/junca/luzul/luzupil3.jpg) <br>
+
+***
+Syren , i familjen syrenväxter.<br>
+[Syren, lat **'Syringa vulgaris'**] 
+(https://sv.wikipedia.org/wiki/Syrene)<br>
+![Syren](http://linnaeus.nrm.se/flora/di/olea/syrin/syrivul13.jpg) <br>
