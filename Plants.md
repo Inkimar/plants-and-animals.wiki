@@ -754,3 +754,12 @@ Sälg - (familjen videväxter.)<br>
 (https://sv.wikipedia.org/wiki/S%C3%A4lg)<br>
 Bild <br>
 ![Sälg](http://linnaeus.nrm.se/flora/di/salica/salix/salicap13.jpg) <br>
+
+***
+Majsmörblomma - (familjen ranunkelväxter )<br>
+[Majsmörblomma, lat **'Ranunculus auricomus'**] 
+(https://sv.wikipedia.org/wiki/Majsm%C3%B6rblomma)<br>
+bild blomma <br>
+![Majsmörblomma](http://linnaeus.nrm.se/flora/di/ranuncula/ranun/ranuaur2.jpg) <br>
+bild blad <br>
+![Majsmörblomma](http://linnaeus.nrm.se/flora/di/ranuncula/ranun/ranuaur5.jpg) <br>
