@@ -808,3 +808,10 @@ Svinmålla  - (Familj Amarantväxter -Amaranthaceae)<br>
 (https://sv.wikipedia.org/wiki/Svinm%C3%A5lla)<br>
 Bild <br>
 ![Svinmålla](http://linnaeus.nrm.se/flora/di/chenopodia/cheno/chenalb1.jpg) <br>
+
+***
+Stormåra  - ( familjen måreväxter. e)<br>
+[Stormåra, lat **'Galium album'**] 
+(https://sv.wikipedia.org/wiki/Storm%C3%A5ra)<br>
+Bild <br>
+![Stormåra](http://linnaeus.nrm.se/flora/di/rubia/galiu/galialb5.jpg) <br>
