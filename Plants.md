@@ -810,10 +810,19 @@ Bild <br>
 ![Svinmålla](http://linnaeus.nrm.se/flora/di/chenopodia/cheno/chenalb1.jpg) <br>
 
 ***
-Stormåra  - ( familjen måreväxter. e)<br>
+Stormåra  - ( familjen måreväxter.)<br>
 [Stormåra, lat **'Galium album'**] 
 (https://sv.wikipedia.org/wiki/Storm%C3%A5ra)<br>
 Bild <br>
 ![Stormåra](http://linnaeus.nrm.se/flora/di/rubia/galiu/galialb5.jpg) <br>
 Bild <br>
 ![Stormåra](http://linnaeus.nrm.se/flora/di/rubia/galiu/galialb4.jpg) <br>
+
+***
+Brudbröd ( familjen rosväxter.)<br>
+[Brudbröd, lat **'Filipendula vulgaris'**] 
+(https://sv.wikipedia.org/wiki/Brudbr%C3%B6d)<br>
+Bild  <br>
+![Brudbröd](http://linnaeus.nrm.se/flora/di/rosa/filip/filivul9.jpg) <br>
+Bild  <br>
+![Brudbröd](http://linnaeus.nrm.se/flora/di/rosa/filip/filivul6.jpg) <br>
