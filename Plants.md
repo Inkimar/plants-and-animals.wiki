@@ -486,15 +486,14 @@ Humbleblomster,  familjen rosväxter. <br>
 ![Humbleblomster](https://upload.wikimedia.org/wikipedia/commons/4/42/Geum_rivale1Juan_Sanchez.jpg) <br>
 
 ***
-Humbleblomster,  familjen rosväxter. <br>
-[Humbleblomster, lat **'Geum rivale'**] 
-(https://sv.wikipedia.org/wiki/Humleblomster)<br>
-![Humbleblomster](https://upload.wikimedia.org/wikipedia/commons/4/42/Geum_rivale1Juan_Sanchez.jpg) <br>
-
-
-***
 Violsläktet,  ett släkte i familjen violväxter. <br>
 " Vanligen har violer hjärtformade blad och asymmetriska blommor med fyra uppåtriktade kronblad, två på varje sida, och ett bredare som är nedåtriktat. " källa wikipedia <br>
 [Violsläktet, lat **'Viola'**] 
 (https://sv.wikipedia.org/wiki/Violsl%C3%A4ktet)<br>
 ![Violsläktet](https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Viola_tricolor_whole.jpg/800px-Viola_tricolor_whole.jpg) <br>
+
+***
+Örnbräken, tillhör ormbunksväxterna.<br>
+[Örnbräken, lat **'Pteridium aquilinum'**] 
+(https://sv.wikipedia.org/wiki/%C3%96rnbr%C3%A4ken)<br>
+![Örnbräken](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Adelaarsvaren_plant_Pteridium_aquilinum.jpg/450px-Adelaarsvaren_plant_Pteridium_aquilinum.jpg) <br>
