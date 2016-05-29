@@ -22,7 +22,7 @@ Var? Vid universitetet, förbi nrm, upp till tunnelbanan.
 10. Jordreva 
 11. Nagelört 
 12. Mandelblomma
-13. Brännäsla 
+13. Brännässla 
 14. Vitplister
 15. Vitsippa 
 16. Svalört
@@ -291,9 +291,9 @@ Bild-2 <br>
 ![Mandelblomma](http://linnaeus.nrm.se/flora/di/saxifraga/saxif/saxigra5.jpg) <br>
 
 ***
-[Brännäsla, lat **'Art: Urtica dioica'**]
+[Brännässla, lat **'Art: Urtica dioica'**]
 (http://linnaeus.nrm.se/flora/di/urtica/urtic/urtidio.html)<br>
-![Brännäsla](http://linnaeus.nrm.se/flora/di/urtica/urtic/urtidio3.jpg) <br>
+![Brännässla](http://linnaeus.nrm.se/flora/di/urtica/urtic/urtidio3.jpg) <br>
 
 ***
 [Vitplister, lat **'Art: Lamium album'**] 
