@@ -603,9 +603,21 @@ Liljekonvalj (Familj =Konvaljväxter, Convallariaceae)<br>
 
 ***
 Getrams (Familj = Sparrisväxter,Asparagaceae)<br>
-[Getrams , lat **' Polygonatum odoratum'**] 
+[Getrams , lat **'Polygonatum odoratum'**] 
 (https://sv.wikipedia.org/wiki/Getrams)<br>
 ![Getrams](http://linnaeus.nrm.se/flora/mono/convallaria/polyg/polyodo7.jpg) <br>
 
 ***
 ## fourth list (2016-05-28, [Hellasgården](http://www.hellasgarden.se/sv/kontakt) )
+
+***
+Groblad (familjen grobladssläktet)<br>
+[Groblad , lat **'Plantago major'**] 
+(https://sv.wikipedia.org/wiki/Groblad)<br>
+![Groblad](http://linnaeus.nrm.se/flora/di/plantagina/plant/planmaj7.jpg) <br>
+
+***
+Groblad (familjen grobladssläktet)<br>
+[Groblad , lat **'Plantago major'**] 
+(https://sv.wikipedia.org/wiki/Groblad)<br>
+![Groblad](http://linnaeus.nrm.se/flora/di/plantagina/plant/planmaj7.jpg) <br>
