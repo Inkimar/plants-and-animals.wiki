@@ -621,3 +621,10 @@ Groblad (familjen grobladssläktet)<br>
 [Älggräs , lat **'Filipendula ulmaria'**] 
 (https://sv.wikipedia.org/wiki/%C3%84lggr%C3%A4s)<br>
 ![Älggräs](http://linnaeus.nrm.se/flora/di/rosa/filip/filiulm4.jpg) <br>
+
+***
+Fårsvingel (Gräs, lat. Poaceae)<br>
+"Fårsvingel är ett flerårigt, tätt tuvat gräs med tuvor som har har en karaktäristisk **blandning av levande grågröna blad och vissna gulnade blad.** " källa Virtuella floran  <br>
+[Fårsvingel , lat **'Festuca ovina'**] 
+(https://sv.wikipedia.org/wiki/F%C3%A5rsvingel)<br>
+![Fårsvingel](http://linnaeus.nrm.se/flora/mono/poa/festu/festovi1.jpg) <br>
