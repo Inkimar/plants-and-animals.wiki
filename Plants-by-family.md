@@ -123,8 +123,8 @@
     Sjöfräken
 
 ##Ärtväxter
-    Gökärt
-    Häckvicker
+    Gökärt ('småbladen är långsmala och saknar klänge.')
+    Häckvicker ('Bladen är parbladigt sammansatta med 4 till 8 småblad och längst ut finns ett klänge. ')
     
 ##Violläktet
 
