@@ -1,15 +1,16 @@
 #TRÄD:
 
 ##Kinesträdsväxter    
-    Hästkastanj
+    Hästkastan
     Lönn
 
 ##Bokväxter
     Ek
 
 ##Björkväxter
-    Björk ( Vårtbjörk i första hand - Glasbjörk i andra hand)
-    Al
+    Vårtbjörk (Den  Björk som är vanligast i Stockholm)
+    Glasbjörk
+    Klibbal (Den Al som är vanligast i Stockholm)
     Hassel
 
 ##Tallväxter
@@ -65,7 +66,7 @@
 ##Flockblommiga växter
     Hundkäx
     Spansk körvel
-    Kirskål
+    Kirskål (kärs)
     Kummin
 
 ##Stenbräckeväxter
