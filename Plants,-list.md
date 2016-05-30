@@ -1,8 +1,8 @@
 #TRÄD:
 
 ##Kinesträdsväxter    
-Hästkastanj
-Lönn
+    Hästkastanj
+    Lönn
 
 ##Bokväxter
     Ek
@@ -29,6 +29,7 @@ Lönn
     Asp
     Sälg
 
+***
 ##Familj Rosväxter, (Rosa SP)    
 ###Rosväxter
     Slån
