@@ -46,6 +46,7 @@
 ##Korgblommiga växter
     Maskros
     Tusensköna
+
 ##Vallmoväxter
     Skelört
 
@@ -142,8 +143,6 @@
 ##Trebladsväxter 
     Ormbär
 
-
-
 ##Slingeväxter
     Slingor
 
@@ -189,4 +188,4 @@ Ex. Hundstarr ('strået skenbart är oleda', inga noder, trekantig stjälk)
     Svinmålla
 
 ##Måreväxter
-    Stormåra
+    Stormåra (Mårorna känns igen på att deras blad vanligen bildar en krans runt stjälken )
