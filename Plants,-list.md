@@ -40,7 +40,7 @@
     Daggkåpa
     Älggräs eller Älgört
     Rönn
-    Brudbröd
+    Brudbröd ( 'Brudbröd är en allmän karaktärsväxt för torra, solöppna ängsbacka' )
     Stenbär
 
 ##Korgblommiga växter
@@ -89,9 +89,13 @@
     Hundäxing
     Vitgröe
     Lundgröe  "Inte tuvor, ett bestånd.Blad står nästan ut vinkelrätt."
-    Bergslok    
+    Bergslok  ('slokar', vacker)
     Fårsvingel
     Kruståtel
+
+##Tågväxter
+    Vårfryle ('fyrverkeri')
+    Knapptåg
 
 ##Viveväxter
     Gullviva
@@ -136,22 +140,21 @@
 ##Trebladsväxter 
     Ormbär
 
-##Tågväxter
-    Vårfryle
-    Knapptåg
+
 
 ##Slingeväxter
     Slingor
 
 ##Slideväxter
+    Bergsyra (större än Ängssyra)
     Ängssyra
-    Bergsyra
+   
 
 ##Konvaljväxter
     Liljekonvalj
 
 ##Sparrisväxter
-    Getrams
+    Getrams ('likhet med Liljekonvalj')
  
 ##Grobladsväxter   
     Groblad
@@ -166,7 +169,7 @@
     Pors
 
 ##Starrsläktet (lat. Carex)
-Ex. Hundstarr
+Ex. Hundstarr ('strået skenbart är oleda', inga noder, trekantig stjälk)
 
 ##Snyltrotsväxter   
     "Natt och Dag" eller Lundkovall
@@ -175,7 +178,7 @@ Ex. Hundstarr
     Skogstry
 
 ##Nejlikväxter
-    Tjärblomster
+    Tjärblomster (Plantan består av en enda stjälk -klibbig substans -  blommor högst upp i en blomställning)
 
 ##Fetbladsväxter
     Kärleksört
