@@ -1,7 +1,7 @@
 #TRÄD:
 
 ##Kinesträdsväxter    
-    Hästkastan
+    Hästkastanj
     Lönn
 
 ##Bokväxter
