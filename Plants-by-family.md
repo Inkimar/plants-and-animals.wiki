@@ -127,6 +127,7 @@
     Häckvicker ('Bladen är parbladigt sammansatta med 4 till 8 småblad och längst ut finns ett klänge. ')
     
 ##Violläktet
+    'Vanligen har violer hjärtformade blad och asymmetriska blommor med fyra uppåtriktade kronblad, två på varje sida, och ett bredare som är nedåtriktat.'
 
 ##Örnbräkenväxter (Ormbunksväxter) 
     Örnbräken
