@@ -27,7 +27,7 @@
     Syren
 
 ##Videväxter
-    Asp
+    Asp ( 'dallrande brlad', långt bladskaft)
     Sälg
 
 ***
