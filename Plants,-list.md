@@ -8,9 +8,9 @@
     Ek
 
 ##Björkväxter
-    Vårtbjörk (Den  Björk som är vanligast i Stockholm)
+    Vårtbjörk (Den Björk som är vanligast i Stockholm)
     Glasbjörk
-    Klibbal (Den Al som är vanligast i Stockholm)
+    Klibbal (Den Al som är vanligast i Stockholm, Gråal är den andra sorten)
     Hassel
 
 ##Tallväxter
