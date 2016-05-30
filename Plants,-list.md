@@ -87,8 +87,7 @@
     Ängskavle
     Hundäxing
     Vitgröe
-    Lundgröe  "Inte tuvor, ett bestånd.
-Blad står nästan ut vinkelrätt."
+    Lundgröe  "Inte tuvor, ett bestånd.Blad står nästan ut vinkelrätt."
     Bergslok    
     Fårsvingel
     Kruståtel
