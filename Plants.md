@@ -919,8 +919,22 @@ Vanlig Fläder  (lat. **Sambucus nigra**)<br>
 ![Vanlig Fläder](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Hyczka_RB1.JPG/800px-Hyczka_RB1.JPG) 
 
 ***
-Druvfläder  (lat. **Sambucus racemosa)**)<br>
+Druvfläder  (lat. **Sambucus racemosa**)<br>
 "" <br>
 [Druvfläder] 
 (https://sv.wikipedia.org/wiki/Druvfl%C3%A4der)<br>
 ![Druvfläder](https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Sambucus_racemosa_a1.jpg/800px-Sambucus_racemosa_a1.jpg)
+
+***
+Ängsgröe  (lat. **Poa pratensis**)<br>
+"" <br>
+[Ängsgröe] 
+(https://sv.wikipedia.org/wiki/%C3%84ngsgr%C3%B6e)<br>
+![Ängsgröe](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Veldbeemdgras_bloeiwijze_Poa_pratensis.jpg/306px-Veldbeemdgras_bloeiwijze_Poa_pratensis.jpg)
+
+***
+Revsmörblomma  (lat. **Ranunculus repens**)<br>
+"" <br>
+[Revsmörblomma] 
+(https://sv.wikipedia.org/wiki/Revsm%C3%B6rblomma)<br>
+![Revsmörblomma](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Creeping_butercup_close_800.jpg/712px-Creeping_butercup_close_800.jpg)
