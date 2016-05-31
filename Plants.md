@@ -124,6 +124,13 @@ Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 ***
 ## fifth list (2016-05-31, Samling Björkhagen kl 18)
 Var ? Björkhagen. Samling vid T-stationen kl. 18.00  <br>
+1. Majbräken (*lat. Athyrium filix-femina*)
+2. Åkertistel (*lat. Cirsium arvense*)
+3. Vanlig smörblomma (*lat. (Ranunculus acris*)
+4. Tussilago  (*lat. Tussilago farfara* - stora blad, gul blomma)
+5. Rödsvingel  (*lat. Festuca rubra*)
+6. Vanlig Fläder (*lat. Sambucus nigra* -svarta bär)
+7. Druvfläder (*lat. Sambucus racemosa* -röda bär)
 
 ## Tenta
 1. *To 2/6*    Tenta blomväxter
@@ -860,3 +867,6 @@ Knapptåg (familjen tågväxter.)<br>
 (https://sv.wikipedia.org/wiki/Knappt%C3%A5g)<br>
 Bild  <br>
 ![Knapptåg](http://linnaeus.nrm.se/flora/mono/junca/juncu/junccon6.jpg) <br>
+
+***
+## Fifth list (2016-05-31, Samling Björkhagen kl 18)
