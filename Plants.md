@@ -89,8 +89,8 @@ Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 
 1. Groblad
 2. Älggräs eller Älgört
-3. Fårsvingel (Gräs, *lat. Poaceae*)
-4. Kruståtel
+3. Fårsvingel (Gräs, *lat. Festuca ovina*)
+4. Kruståtel (Gräs, *lat. Deschampsia flexuosa* -växer torrt)
 5. Blåbär
 6. Lingon
 7. Ljung
@@ -126,12 +126,14 @@ Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 Var ? Björkhagen. Samling vid T-stationen kl. 18.00  <br>
 
 1. Majbräken (*lat. Athyrium filix-femina*)
-2. Åkertistel (*lat. Cirsium arvense*)
+2. Åkertistel (*lat. Cirsium arvense* - 'snäll tistel', taggar på löv, stjälken snarare hårig)
 3. Vanlig smörblomma (*lat. (Ranunculus acris*)
 4. Tussilago  (*lat. Tussilago farfara* - stora blad, gul blomma)
-5. Rödsvingel  (*lat. Festuca rubra*)
+5. Rödsvingel -Gräs- (*lat. Festuca rubra*)
 6. Vanlig Fläder (*lat. Sambucus nigra* -svarta bär)
 7. Druvfläder (*lat. Sambucus racemosa* -röda bär)
+8. Ängsgröe -Gräs- (*lat. Poa pratensis* -mörkgrön, större vippa än vitgröe, styvare än vitgröe)
+9. Revsmörblomma (*lat. Ranunculus repens* -växer revigt) 
 
 ## Tenta
 1. *To 2/6*    Tenta blomväxter
@@ -242,6 +244,7 @@ Löv <br>
 ***
 [Hägg, lat **'Art: Prunus padus (Släkte: Prunus)'**]
 (http://linnaeus.nrm.se/flora/di/rosa/prunu/prunpad.html)<br>
+"se undersidan, nerver går ihoå vid kanten. Små sågningar" <br>
 ![Hägg](http://linnaeus.nrm.se/flora/di/rosa/prunu/prunpad8.jpg) <br>
 Blomma <br>
 ![Hägg](http://linnaeus.nrm.se/flora/di/rosa/prunu/prunpad3.jpg)
@@ -572,6 +575,7 @@ Slingesläktet ,  familjen slingeväxter. <br>
 ***
 Lundgröe (Familj = Gräs, Poaceae ) <br>
 [Lundgröe, lat **'Poa nemoralis'**] 
+"står vanligtvist inte i solen" <br>
 (https://sv.wikipedia.org/wiki/Lundgr%C3%B6e)<br>
 ![Lundgröe](http://linnaeus.nrm.se/flora/mono/poa/poa/poanem4.jpg) <br>
 
