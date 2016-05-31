@@ -446,6 +446,7 @@ Skott med kottar
 ***
 [Hallon, lat **'Rubus idaeus'**] 
 (https://sv.wikipedia.org/wiki/Hallon)<br>
+"Ljus undersida" <br>
 ![x](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Wild_Rubus_idaeus.jpg/800px-Wild_Rubus_idaeus.jpg) <br>
 
 ***
