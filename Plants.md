@@ -909,4 +909,18 @@ Rödsvingel  (lat. **Festuca rubra**)<br>
 "" <br>
 [Rödsvingel] 
 (https://sv.wikipedia.org/wiki/R%C3%B6dsvingel)<br>
-![Rödsvingel](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Festuca_rubra.JPG/450px-Festuca_rubra.JPG) <br>
+![Rödsvingel](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Festuca_rubra.JPG/450px-Festuca_rubra.JPG)
+
+***
+Vanlig Fläder  (lat. **Sambucus nigra**)<br>
+"" <br>
+[Vanlig Fläder] 
+(https://sv.wikipedia.org/wiki/Fl%C3%A4der)<br>
+![Vanlig Fläder](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Hyczka_RB1.JPG/800px-Hyczka_RB1.JPG) 
+
+***
+Druvfläder  (lat. **Sambucus racemosa)**)<br>
+"" <br>
+[Druvfläder] 
+(https://sv.wikipedia.org/wiki/Druvfl%C3%A4der)<br>
+![Druvfläder](https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Sambucus_racemosa_a1.jpg/800px-Sambucus_racemosa_a1.jpg)
