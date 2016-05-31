@@ -901,5 +901,12 @@ Vanlig smörblomma  (lat. **Ranunculus acris**)<br>
 Tussilago  (lat. **Tussilago farfara**)<br>
 "" <br>
 [Tussilago] 
-(https://sv.wikipedia.org/wiki/Sm%C3%B6rblomma)<br>
-![Vanlig smörblomma](https://upload.wikimedia.org/wikipedia/commons/a/a6/TussilagoMK.jpg) <br>
+(https://sv.wikipedia.org/wiki/H%C3%A4sthov)<br>
+![Tussilago](https://upload.wikimedia.org/wikipedia/commons/a/a6/TussilagoMK.jpg) <br>
+
+***
+Rödsvingel  (lat. **Festuca rubra**)<br>
+"" <br>
+[Rödsvingel] 
+(https://sv.wikipedia.org/wiki/R%C3%B6dsvingel)<br>
+![Rödsvingel](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Festuca_rubra.JPG/450px-Festuca_rubra.JPG) <br>
