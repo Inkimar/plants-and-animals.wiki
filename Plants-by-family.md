@@ -95,7 +95,7 @@
     Kruståtel
 
 ##Tågväxter
-    Vårfryle ('fyrverkeri')
+    Vårfryle ('fyrverkeri', latin Luzula Pilosa " Artnamnet pilosa kommer av latinets pilus (hår) och betyder hårig ")
     Knapptåg
 
 ##Viveväxter
