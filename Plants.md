@@ -576,7 +576,7 @@ Slingesläktet ,  familjen slingeväxter. <br>
 Lundgröe (Familj = Gräs, Poaceae ) <br>
 [Lundgröe, lat **'Poa nemoralis'**] 
 (https://sv.wikipedia.org/wiki/Lundgr%C3%B6e)<br>
-"står vanligtvist inte i solen" <br>
+"bladen står rätt ut, '90grader' - står vanligtvist inte i solen" <br>
 ![Lundgröe](http://linnaeus.nrm.se/flora/mono/poa/poa/poanem4.jpg) <br>
 
 ***
