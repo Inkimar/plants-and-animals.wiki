@@ -876,3 +876,22 @@ Bild  <br>
 
 ***
 ## Fifth list (2016-05-31, Samling Björkhagen kl 18)
+Majbräken (lat. **Athyrium filix-femina**)<br>
+"sporgömmorna är inte runda, ser snarare ut som kommatecken - ej hårig nere på bladstjälken" <br>
+[Majbräken] 
+(https://sv.wikipedia.org/wiki/Majbr%C3%A4ken)<br>
+![Knapptåg](https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Athyrium_filix-femina0.jpg/800px-Athyrium_filix-femina0.jpg) <br>
+
+***
+Åkertistel (lat. **Cirsium arvense**)<br>
+"den snälla 'tisteln' " <br>
+[Åkertistel] 
+(https://sv.wikipedia.org/wiki/%C3%85kertistel)<br>
+Åkertistel i blom <br>
+![Åkertistel](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Cirsium_arvense_-_p%C3%B5ldohakas.jpg/421px-Cirsium_arvense_-_p%C3%B5ldohakas.jpg) <br>
+
+Vanlig smörblomma  (lat. **Ranunculus acris**)<br>
+"" <br>
+[Vanlig smörblomma ] 
+(https://sv.wikipedia.org/wiki/Sm%C3%B6rblomma)<br>
+![Vanlig smörblomma](https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Ranunculus_acris_new.jpg/550px-Ranunculus_acris_new.jpg) <br>
