@@ -106,7 +106,7 @@
     ex, skogsförgätmigej eller äkta förgätmigej (förgätmigej:ejer)
 
 ##Ripsväxter
-    Måbär
+    Måbär (uppstående klasar, Bladen är små, grunt treflikiga och särskilt på undersidan glänsande.)
 
 ##Berberisväxter
     Berberis
