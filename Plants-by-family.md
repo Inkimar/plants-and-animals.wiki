@@ -121,7 +121,10 @@
 
 ##Träjonväxter (Ormbunksväxter) 
     Träjon
+
+##Majbräkenväxter (Ormbunksväxter) 
     Majbräken
+
 ##Näveväxter
     Midsommarblomster / Skogsnäva
 
