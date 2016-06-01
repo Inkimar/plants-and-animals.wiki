@@ -162,17 +162,6 @@ Familj Violväxter (lat 'Violaceae')
 (https://sv.wikipedia.org/wiki/G%C3%B6k%C3%A4rt)
 Familj ärtväxter (lat 'Fabaceae') 
 
-***
-
-## Short Latin
-* Album = vit
-* Nigrum = svart
-* Flavum = Yellow
-* Viride = Green
-* Poaceae = gräs
-* Sylvestris = skog
-* Sylvaticum, har betydelsen växande i skog. ( källa : https://sv.wikipedia.org/wiki/Midsommarblomster )
-
 
 ***
 
