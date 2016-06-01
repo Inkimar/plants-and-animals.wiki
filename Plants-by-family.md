@@ -21,9 +21,9 @@
 ##Familj Rosväxter, (Rosa SP)    
 ###Rosväxter
     Slån (små blad, *vassa tornar*, blommar i maj oftast innan bladen att löven spruckit ut)
-    Hägg (starkt doftande, , Bladen är ovala och vasst sågtandade - Hägg angrips ofta av fjärilen häggspinnmal)
+    Hägg (starkt doftande, 'nerver går ihop vid kanten', Bladen är ovala och vasst sågtandade - Hägg angrips ofta av fjärilen häggspinnmal)
     Rönn (Bladen är parbladiga, har vanligen sex till åtta bladpar och ett uddblad. Småbladen är mörkgröna och vasst sågtandade )
-    Hallon
+    Hallon (ljus undersida )
     Stenbär
     Humleblomster
     Daggkåpa
