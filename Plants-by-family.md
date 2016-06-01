@@ -41,7 +41,7 @@
     Skelört
 
 ##Kransblommiga växter
-    Jordreva
+    Jordreva (Jordreva är  krypande, Bladen är skaftade och har rundad till njurlik bladskiva med naggad kant.  )
     Vitplister
     Stinksyska
     Blåsuga
