@@ -43,8 +43,8 @@
 ##Kransblommiga växter
     Jordreva (Jordreva är  krypande, Bladen är skaftade och har rundad till njurlik bladskiva med naggad kant.  )
     Vitplister
-    Stinksyska
-    Blåsuga
+    Stinksyska ( De påminner om brännässlans,Blommorna är mörkt brunröda och sitter samlade i axlika ställningar i stjälkens topp. Kronan är tvåläppig och underläppen har ofta vita teckningar)
+    Blåsuga (Blåsuga är lätt att känna igen på den pyramidformiga uppbyggnaden med de stora färgade stödbladen.)
 
 ##Korsblommiga växter
     Nagelört
