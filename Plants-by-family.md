@@ -34,8 +34,8 @@
 ##Korgblommiga växter
     Maskros
     Tusensköna
-    Tussilago
-    Åkertistel
+    Tussilago eller hästhov ( är en liten gul blomma ,  De stora rabarberliknande blad som efterträder blomningen är mindre uppskattade.)
+    Åkertistel ( vanligen så gott som tornlös )
 
 ##Vallmoväxter
     Skelört
