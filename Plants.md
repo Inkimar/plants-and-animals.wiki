@@ -136,18 +136,8 @@ Var ? Björkhagen. Samling vid T-stationen kl. 18.00  <br>
 9. Revsmörblomma (*lat. Ranunculus repens* -växer revigt) 
 
 ## Tenta
-1. *To 2/6*    Tenta blomväxter
+1. To 2/6    Tenta blomväxter
 2. To 9/6    Omtenta växter
-
-## Not on list (2016-05-24).
-**Chaerophyllum** <br>
-
-1. [Rysskörvel, lat 'Chaerophyllum prescottii DC.']
-(http://linnaeus.nrm.se/flora/di/apia/chaer/chaepre.html)
-2. [Rotkörvel, lat 'Chaerophyllum bulbosum L.']
-(http://linnaeus.nrm.se/flora/di/apia/chaer/chaebul.html)
-
-
 ## Lista med Tove,  (2016-05-24)
 
 1. [Smultron, lat 'Fragaria vesca' - Rosväxt ] 
@@ -156,31 +146,21 @@ Familj Rosväxter ( lat'Rosaceae')
 2. [Liljekonvalj, lat 'Convallaria majalis']
 (https://sv.wikipedia.org/wiki/Liljekonvalj) 
 Liljekonvalj är fridlyst på vissa platser i landet
-3. [Vitklöver, lat 'Trifolium repens']
+3. NOT [Vitklöver, lat 'Trifolium repens']
 (https://sv.wikipedia.org/wiki/Vitkl%C3%B6ver) 
 Familj ärtväxter (lat 'Fabaceae') 
-4. [Kråkvicker , lat 'Vicia cracca' ] 
+4. NOT [Kråkvicker , lat 'Vicia cracca' ] 
 (https://sv.wikipedia.org/wiki/Kr%C3%A5kvicker)
 Familj ärtväxter (lat 'Fabaceae') 
 5. [Daggkåpa, lat 'Alchemilla vulgaris L'] 
 (https://sv.wikipedia.org/wiki/Daggk%C3%A5pa)
 Familj Rosväxter (lat 'Rosaceae')
-6. [Ängsviol, lat 'Viola canina']
+6. NOT [Ängsviol, lat 'Viola canina']
 (https://sv.wikipedia.org/wiki/%C3%84ngsviol)
 Familj Violväxter (lat 'Violaceae')
 7. [Gökärt, lat 'Lathyrus linifolius']
 (https://sv.wikipedia.org/wiki/G%C3%B6k%C3%A4rt)
 Familj ärtväxter (lat 'Fabaceae') 
-
-
-***
-## Some trees
-1. Tall "barren sitter två och två " [Tall, lat 'Pinus sylvestris'] (https://sv.wikipedia.org/wiki/Tall)
-2. [Gran, lat 'Picea abies'](https://sv.wikipedia.org/wiki/Gran)
-3. Ask
-4. Hassel
-5. Alm
-
 
 ***
 
