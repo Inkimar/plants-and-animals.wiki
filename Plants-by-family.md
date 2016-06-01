@@ -20,7 +20,7 @@
 ***
 ##Familj Rosväxter, (Rosa SP)    
 ###Rosväxter
-    Slån
+    Slån (små blad, *vassa tornar*, blommar i maj oftast innan bladen att löven spruckit ut)
     Hägg
     Hallon
     Humleblomster
