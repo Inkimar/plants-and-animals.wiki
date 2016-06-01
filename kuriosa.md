@@ -14,6 +14,7 @@
 * Flavum = Yellow
 * Viride = Green
 * Poaceae = gräs
-* Sylvestris = skog
-* Sylvaticum, har betydelsen växande i skog. ( källa : https://sv.wikipedia.org/wiki/Midsommarblomster )
+* sylva (skog)
+     * Sylvestris = skog
+     * Sylvaticum, har betydelsen växande i skog. ( källa : https://sv.wikipedia.org/wiki/Midsommarblomster )
 
