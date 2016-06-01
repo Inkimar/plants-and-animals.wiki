@@ -146,10 +146,7 @@ Var ? Björkhagen. Samling vid T-stationen kl. 18.00  <br>
 (http://linnaeus.nrm.se/flora/di/apia/chaer/chaepre.html)
 2. [Rotkörvel, lat 'Chaerophyllum bulbosum L.']
 (http://linnaeus.nrm.se/flora/di/apia/chaer/chaebul.html)
-3. [midsommarblomster (skogsnäva), lat 'Geranium sylvaticum'] 
-(https://sv.wikipedia.org/wiki/Midsommarblomster)
 
-![midsommarblomster](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Geranium_sylvaticum.JPG/320px-Geranium_sylvaticum.JPG)
 
 ## Lista med Tove,  (2016-05-24)
 
