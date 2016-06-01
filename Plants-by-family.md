@@ -1,33 +1,17 @@
-#TRÄD:
-
-##Kinesträdsväxter    
+#TRÄD:   
     Hästkastanj
     Lönn
-
-##Bokväxter
     Ek
-
-##Björkväxter
     Vårtbjörk (Den Björk som är vanligast i Stockholm)
     Glasbjörk
     Klibbal (Den Al som är vanligast i Stockholm, Gråal är den andra sorten)
     Hassel
-
-##Tallväxter
     Tall
-
-##Almväxter
     Alm
-
-##Cypressväxter
     En
-
-##Syrenväxter
-    Ask (Världsträdet Yggdrasil, 'Bladen är, liksom rönnens, parbladiga med omkring 5 par cirka 8 cm långa blad och ett ensamt toppblad i yttersta spetsen' )
+    Ask ('Bladen är, liksom rönnens, *parbladiga* med omkring 5 par cirka 8 cm långa blad och ett ensamt toppblad i yttersta spetsen' )
     Syren
-
-##Videväxter
-    Asp ( 'dallrande brlad', långt bladskaft)
+    Asp ( 'dallrande blad', långt bladskaft)
     Sälg
 
 ***
