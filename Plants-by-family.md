@@ -142,10 +142,10 @@
     Midsommarblomster / Skogsnäva
 
 ##Trebladsväxter 
-    Ormbär
+    Ormbär ('som en spindel')
 
 ##Slingeväxter
-    Slingor
+    Slingor ( vattenväxt )
 
 ##Slideväxter
     Bergsyra (större än Ängssyra)
