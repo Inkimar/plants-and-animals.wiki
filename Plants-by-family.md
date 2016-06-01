@@ -71,7 +71,7 @@
     Vitsippa
     Blåsippa
     Svalört ( hjärtformade blad "Svalört skiljer sig från de andra smörblommorna genom sina hela blad och stora blommor med många kronblad - Bladen är rundat hjärtlika, kala och lite köttiga, med naggad kant." )
-    Kabbeleka/Kabbleka (Bladen är glänsande mörkgröna och njur- till hjärtformade med naggad kant)
+    Kabbeleka/Kabbleka ('Gillar fukt' -> Bladen är glänsande mörkgröna och njur- till hjärtformade med naggad kant)
     Majsmörblomma ( Vid basen av stjälken sitter ett fåtal skaftade basalblad med njurlik eller hjärtlik omkrets och som i varierande grad är uppflikade, ofta med tre till fem huvudflika) 
     Vanlig smörblomma ( inga räfflor på stjälk )
     Revsmörblomma (räfflad stjälk, en vältuvecklad blomma till skillnad från Majsmörblomma)
