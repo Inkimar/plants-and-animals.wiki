@@ -177,7 +177,7 @@
     "Natt och Dag" eller Lundkovall
 
 ##Kaprifolväxter
-    Skogstry
+    Skogstry ("Bladen sitter motsatta och är grågröna och mjukhåriga med helbräddad kant. Skogstry blommar i maj med gulvita blommor som sitter parvis på korta skaft från bladvecken. Blomkronan är tvåläppig och omkring en centimeter lång,"
 
 ##Nejlikväxter
     Tjärblomster (Plantan består av en enda stjälk -klibbig substans -  blommor högst upp i en blomställning)
