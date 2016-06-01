@@ -5,7 +5,7 @@
     Vårtbjörk (vanligast i Stockholm, mörkare nere vid stammen)
     Glasbjörk
     Klibbal (vanligast i Stockholm, “Klibbalen har en karaktäristisk bladform, en omvänt äggrund eller genom den urnupna spetsen omvänt hjärtlik bladskiva.“ )
-    Hassel
+    Hassel (Bladen är stora, nästan runda, vasst dubbelsågade och mjukhåriga, bladbasen är symmetrisk och hjärtlik till skillnad från alm)
     Tall
     Alm
     En
