@@ -69,7 +69,7 @@
    
 ##Ranunkelväxter (Ranunculus, smörblommor)
     Vitsippa
-    Blåsippa
+    Blåsippa (bladen, tre tydliga lober )
     Svalört ( hjärtformade blad "Svalört skiljer sig från de andra smörblommorna genom sina hela blad och stora blommor med många kronblad - Bladen är rundat hjärtlika, kala och lite köttiga, med naggad kant." )
     Kabbeleka/Kabbleka ('Gillar fukt' -> Bladen är glänsande mörkgröna och njur- till hjärtformade med naggad kant)
     Majsmörblomma ( Vid basen av stjälken sitter ett fåtal skaftade basalblad med njurlik eller hjärtlik omkrets och som i varierande grad är uppflikade, ofta med tre till fem huvudflika) 
@@ -78,16 +78,16 @@
     Trolldruva (med vita blommor som sitter samlade i korta, täta, toppställda klasar.Bladen är stora, nästan vågrätt utbredda och vanligen tre gånger pardelade)
 
 #Gräs - Poaceae - har noder, har snärp
-    1. Vårbrodd (just nu mkt 'vitt' i den 
+    1. Vårbrodd (just nu mkt 'vitt' i den )
     2. Ängskavle
     3. Hundäxing ( en bak och en framsida )
-    4. Ängsgröe ( lik vitgröe, större, den är ganska styv, "översta bladet är kort, det når inte över vippan")
-    5. Vitgröe (liten pyramidformad vippa,  Bladen är ljusgröna )
+    4. Ängsgröe ( "ax åt alla hållt" -lik vitgröe, större, den är ganska styv, "översta bladet är kort, det når inte över vippan")
+    5. Vitgröe ("ax åt alla hållt" -liten pyramidformad vippa,  Bladen är ljusgröna )
     6. Lundgröe (trivs i skugga - "Inte tuvor, utan bestånd. Blad står nästan ut vinkelrätt." )
     7. Bergslok  ('slokar', vacker)
     8. Fårsvingel (ofta finns fjolårets gräs i tuvan eftersom ingen betar)
-    9. Rödsvingel
-    10 Kruståtel
+    9. Rödsvingel ("ax åt två håll", Strörre än fårsvingel , blir röd om den står i solen.)
+    10 Kruståtel ( växer torrt - 'ibland krusig', platta blad)
 
 ##halvgräs -carex
      Deras strån är oftast trekantiga och saknar ledknutar
@@ -97,7 +97,7 @@
     Knapptåg
 
 ##Viveväxter
-    Gullviva
+    Gullviva (  med en basal bladrosett och en två till tre decimeter hög blomstängel med gula blommor. Bladen är oregelbundet tandade i kanten och har en tvärt avsmalnande bladbas. Den bladlösa stängeln )
 
 ##Mistelväxter
     Mistel
