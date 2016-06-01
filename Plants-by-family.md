@@ -24,7 +24,7 @@
     Hägg (starkt doftande, 'nerver går ihop vid kanten', Bladen är ovala och vasst sågtandade - Hägg angrips ofta av fjärilen häggspinnmal)
     Rönn (Bladen är parbladiga, har vanligen sex till åtta bladpar och ett uddblad. Småbladen är mörkgröna och vasst sågtandade )
     Hallon (ljus undersida )
-    Stenbär
+    Stenbär ( en ört i hallonsläktet,)
     Humleblomster
     Daggkåpa
     Älggräs  ( " gräddvita, starkt doftande blommor" - sammansatta blad, ett uddblad - 'små utväxta stjärnor' -     liknar Brudbröd men är högre med mångbladig stjälk,)
@@ -149,7 +149,7 @@
     Slingor ( vattenväxt )
 
 ##Slideväxter
-    Ängssyra (större än Ängssyra)
+    Ängssyra (större än bergsyra)
     Bergsyra (mindre, 'hillebardlika' blad )
    
 
