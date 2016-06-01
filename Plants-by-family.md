@@ -22,7 +22,7 @@
 ###Rosväxter
     Slån (små blad, *vassa tornar*, blommar i maj oftast innan bladen att löven spruckit ut)
     Hägg (starkt doftande, , Bladen är ovala och vasst sågtandade - Hägg angrips ofta av fjärilen häggspinnmal)
-    Rönn
+    Rönn (Bladen är parbladiga, har vanligen sex till åtta bladpar och ett uddblad. Småbladen är mörkgröna och vasst sågtandade )
     Hallon
     Stenbär
     Humleblomster
