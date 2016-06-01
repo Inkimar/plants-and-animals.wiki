@@ -4,7 +4,7 @@
     Ek
     Vårtbjörk (vanligast i Stockholm, mörkare nere vid stammen)
     Glasbjörk
-    Klibbal (Den Al som är vanligast i Stockholm, Gråal är den andra sorten)
+    Klibbal (vanligast i Stockholm, “Klibbalen har en karaktäristisk bladform, en omvänt äggrund eller genom den urnupna spetsen omvänt hjärtlik bladskiva.“ )
     Hassel
     Tall
     Alm
