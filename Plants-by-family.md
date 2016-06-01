@@ -43,7 +43,7 @@
 ##Kransblommiga växter
     Jordreva (Jordreva är  krypande, Bladen är skaftade och har rundad till njurlik bladskiva med naggad kant.  )
     Vitplister
-    Stinksyska ( De påminner om brännässlans,Blommorna är mörkt brunröda och sitter samlade i axlika ställningar i stjälkens topp. Kronan är tvåläppig och underläppen har ofta vita teckningar)
+    Stinksyska ( 'luktar illa såsom flenörten' - De påminner om brännässlans,Blommorna är mörkt brunröda och sitter samlade i axlika ställningar i stjälkens topp. Kronan är tvåläppig och underläppen har ofta vita teckningar)
     Blåsuga (Blåsuga är lätt att känna igen på den pyramidformiga uppbyggnaden med de stora färgade stödbladen.)
 
 ##Korsblommiga växter
@@ -89,8 +89,9 @@
     9. Rödsvingel ("ax åt två håll", Strörre än fårsvingel , blir röd om den står i solen.)
     10 Kruståtel ( växer torrt - 'ibland krusig', platta blad)
 
-##halvgräs -carex
+## Släkte Carex (Starrsläktet i Familjen halvgräs )
      Deras strån är oftast trekantiga och saknar ledknutar
+     Ex. Hundstarr ('strået skenbart är oleda', inga noder, trekantig stjälk)
 
 ##Tågväxter
     Vårfryle ('fyrverkeri', latin Luzula Pilosa "Artnamnet pilosa kommer av latinets pilus (hår) och betyder hårig")
@@ -112,14 +113,14 @@
     Berberis (tornig buske som kan bli över två meter hög. Bladen är omvänt äggrunda med sågad kant,gula blommor som har en stark unken doft)
 
 ##Flenörtsväxter
-    Flenört
+    Flenört ('luktar illa såsom stinksyska' Bladen sitter motsatta och är spetsigt äggrunda med tvär bas och grovt och ojämnt sågad kant.)
 
 ##Lökväxter
     Ramslök
 
 ##Fräkenväxter
-    Åkerfräken
-    Sjöfräken
+    Åkerfräken ( inte grenad )
+    Sjöfräken ( ta det på habitat? "helst i vatten och i sumpiga ..."  med ogrenad eller mycket sparsamt grenad stjälk 
 
 ##Ärtväxter
     Gökärt ('småbladen är långsmala och saknar klänge.')
@@ -148,8 +149,8 @@
     Slingor ( vattenväxt )
 
 ##Slideväxter
-    Bergsyra (större än Ängssyra)
-    Ängssyra
+    Ängssyra (större än Ängssyra)
+    Bergsyra (mindre, 'hillebardlika' blad )
    
 
 ##Konvaljväxter
@@ -164,14 +165,13 @@
 
 ##Ljungväxter
     Blåbär
-    Lingon
+    Lingon ('läderartade blad')
     Ljung
 
 ##Porsväxter
-    Pors
+    Pors ( "oansenliga blommor som sitter samlade i korta axlika hängen","Bladen sitter strödda och är gråaktiga, omvänt lansettlika")
 
-##Starrsläktet (lat. Carex)
-Ex. Hundstarr ('strået skenbart är oleda', inga noder, trekantig stjälk)
+
 
 ##Snyltrotsväxter   
     "Natt och Dag" eller Lundkovall
