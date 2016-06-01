@@ -47,18 +47,19 @@
     Blåsuga (Blåsuga är lätt att känna igen på den pyramidformiga uppbyggnaden med de stora färgade stödbladen.)
 
 ##Korsblommiga växter
-    Nagelört
+    Nagelört ("Blommorna är vita med djupt tvåflikiga kronblad. " , har bladen samlade i en liten rosett vid marken. Stjälken är upprätt och saknar blad, rosettbladen är små, omkring en centimeter långa, och har helbräddad kant)
     Löktrav
-    Backtrav
+    Backtrav ( "blad helbräddade", Stjälken är kal eller nedtill hårig och ganska sparsamt grenig upptill )
     Penningört
-    Ryssgubbe
-    Sommargyllen
+    Ryssgubbe (stort blad jmf med Sommargyllen)
+    Sommargyllen (litet blad jmf med Ryssgubbe)
 
 ##Flockblommiga växter
-    Hundkäx
-    Spansk körvel
+    Hundkäx ( Bladen är triangulära och två till tre gånger pardelade )
+    Kummin (kan lätt kännas igen på de små finflikiga bladen som sitter vid basen av bladslidorna)
+    Spansk körvel ( Spansk körvel ser mest ut som en stor och tät hundkäx, men känns lätt igen på sin starka doft, sina ljusgröna håriga blad och speciella frukter. ->Om man gnuggar bladen luktar de starkt av anis eller bröstkaramell. )
     Kirskål (kärs)
-    Kummin
+    
 
 ##Stenbräckeväxter
     Mandelblomma
