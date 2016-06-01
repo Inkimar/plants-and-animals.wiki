@@ -80,8 +80,8 @@
 #Gräs - Poaceae - har noder, har snärp
     1. Vårbrodd
     2. Ängskavle
-    3. Hundäxing
-    4. Ängsgröe
+    3. Hundäxing ( en bak och en framsida )
+    4. Ängsgröe ( lik vitgröe, större, den är ganska styv, "översta bladet är kort, det når inte över vippan")
     5. Vitgröe (liten pyramidformad vippa,  Bladen är ljusgröna )
     6. Lundgröe  "Inte tuvor, utan bestånd. Blad står nästan ut vinkelrätt."
     7. Bergslok  ('slokar', vacker)
@@ -100,7 +100,7 @@
     Mistel
 
 ##Strävbladiga växter
-    Förgätmigej
+    ex, skogsförgätmigej eller äkta förgätmigej (förgätmigej:ejer)
 
 ##Ripsväxter
     Måbär
