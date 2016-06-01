@@ -13,6 +13,9 @@
     Syren
     Asp ( 'dallrande blad', långt bladskaft)
     Sälg
+    Vanlig Fläder
+    Druvfläder
+    
 
 ***
 ##Familj Rosväxter, (Rosa SP)    
@@ -30,6 +33,8 @@
 ##Korgblommiga växter
     Maskros
     Tusensköna
+    Tussilago
+    Åkertistel
 
 ##Vallmoväxter
     Skelört
@@ -62,21 +67,25 @@
    
 ##Ranunkelväxter
     Vitsippa
+    Blåsippa
     Svalört
     Kabbeleka
-    Blåsippa
     Majsmörblomma
+    Vanlig smörblomma
+    Revsmörblomma
     Trolldruva
 
 #Gräs - Poaceae
     Vårbrodd
     Ängskavle
     Hundäxing
-    Ängsgröe ny
+    Ängsgröe
     Vitgröe
-    Lundgröe  "Inte tuvor, ett bestånd.Blad står nästan ut vinkelrätt."
-    Bergslok  ('slokar', vacker - Latin. Melica *nutans*. "Artnamnet *nutans* kommer av latinets *nutare* (luta) och betyder lutande")
-    Fårsvingel
+    Lundgröe  "Inte tuvor, utan ett bestånd. Blad står nästan ut vinkelrätt."
+    Ängsgröe
+    Bergslok  ('slokar', vacker)
+    Fårsvingel (ofta finns fjolets gräs i tuvan eftersom ingen betar)
+    Rödsvingel
     Kruståtel
 
 ##Tågväxter
