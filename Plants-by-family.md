@@ -1,6 +1,6 @@
 #TRÄD:   
-    Hästkastanj
-    Lönn
+    Hästkastanj (blad är uppemot 25 cm långa och sammansatt fingrade med sågtandade kanter.)
+    Lönn (handflikiga blad, 'kanada')
     Ek
     Vårtbjörk (vanligast i Stockholm, mörkare nere vid stammen)
     Glasbjörk
