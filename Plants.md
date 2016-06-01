@@ -437,6 +437,8 @@ Bär <br>
 ***
 [Flenört, lat **'Scrophularia nodosa'**] 
 (https://sv.wikipedia.org/wiki/Flen%C3%B6rt)<br>
+"Bladen sitter motsatta och är spetsigt äggrunda med tvär bas och grovt och ojämnt sågad kant. " <br>
+![x](http://linnaeus.nrm.se/flora/di/scrophularia/scrop/scronod8.jpg) <br>
 ![x](https://upload.wikimedia.org/wikipedia/commons/c/cc/Scrophularia_nodosa1.jpg) <br>
 ![x](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Flen%C3%B6rt_n%C3%A4rbild.jpg/481px-Flen%C3%B6rt_n%C3%A4rbild.jpg) <br>
 
