@@ -77,17 +77,17 @@
     Revsmörblomma (räfflad stjälk, en vältuvecklad blomma till skillnad från Majsmörblomma)
     Trolldruva (med vita blommor som sitter samlade i korta, täta, toppställda klasar.Bladen är stora, nästan vågrätt utbredda och vanligen tre gånger pardelade)
 
-#Gräs - Poaceae
+#Gräs - Poaceae - har noder, har snärp
     1. Vårbrodd
     2. Ängskavle
-    Hundäxing
-    Ängsgröe
-    Vitgröe
-    Lundgröe  "Inte tuvor, utan ett bestånd. Blad står nästan ut vinkelrätt."
-    Bergslok  ('slokar', vacker)
-    Fårsvingel (ofta finns fjolets gräs i tuvan eftersom ingen betar)
-    Rödsvingel
-    Kruståtel
+    3. Hundäxing
+    4. Ängsgröe
+    5. Vitgröe (liten pyramidformad vippa,  Bladen är ljusgröna )
+    6. Lundgröe  "Inte tuvor, utan bestånd. Blad står nästan ut vinkelrätt."
+    7. Bergslok  ('slokar', vacker)
+    8. Fårsvingel (ofta finns fjolårets gräs i tuvan eftersom ingen betar)
+    9. Rödsvingel
+    10 Kruståtel
 
 ##Tågväxter
     Vårfryle ('fyrverkeri', latin Luzula Pilosa " Artnamnet pilosa kommer av latinets pilus (hår) och betyder hårig ")
