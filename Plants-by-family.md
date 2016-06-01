@@ -70,7 +70,7 @@
 ##Ranunkelväxter (Ranunculus, smörblommor)
     Vitsippa
     Blåsippa
-    Svalört (Svalört skiljer sig från de andra smörblommorna genom sina hela blad och stora blommor med många kronblad - Bladen är rundat hjärtlika, kala och lite köttiga, med naggad kant. )
+    Svalört ( hjärtformade blad "Svalört skiljer sig från de andra smörblommorna genom sina hela blad och stora blommor med många kronblad - Bladen är rundat hjärtlika, kala och lite köttiga, med naggad kant." )
     Kabbeleka/Kabbleka (Bladen är glänsande mörkgröna och njur- till hjärtformade med naggad kant)
     Majsmörblomma ( Vid basen av stjälken sitter ett fåtal skaftade basalblad med njurlik eller hjärtlik omkrets och som i varierande grad är uppflikade, ofta med tre till fem huvudflika) 
     Vanlig smörblomma ( inga räfflor på stjälk )
@@ -78,19 +78,19 @@
     Trolldruva (med vita blommor som sitter samlade i korta, täta, toppställda klasar.Bladen är stora, nästan vågrätt utbredda och vanligen tre gånger pardelade)
 
 #Gräs - Poaceae - har noder, har snärp
-    1. Vårbrodd
+    1. Vårbrodd (just nu mkt 'vitt' i den 
     2. Ängskavle
     3. Hundäxing ( en bak och en framsida )
     4. Ängsgröe ( lik vitgröe, större, den är ganska styv, "översta bladet är kort, det når inte över vippan")
     5. Vitgröe (liten pyramidformad vippa,  Bladen är ljusgröna )
-    6. Lundgröe  "Inte tuvor, utan bestånd. Blad står nästan ut vinkelrätt."
+    6. Lundgröe (trivs i skugga - "Inte tuvor, utan bestånd. Blad står nästan ut vinkelrätt." )
     7. Bergslok  ('slokar', vacker)
     8. Fårsvingel (ofta finns fjolårets gräs i tuvan eftersom ingen betar)
     9. Rödsvingel
     10 Kruståtel
 
 ##Tågväxter
-    Vårfryle ('fyrverkeri', latin Luzula Pilosa " Artnamnet pilosa kommer av latinets pilus (hår) och betyder hårig ")
+    Vårfryle ('fyrverkeri', latin Luzula Pilosa "Artnamnet pilosa kommer av latinets pilus (hår) och betyder hårig")
     Knapptåg
 
 ##Viveväxter
