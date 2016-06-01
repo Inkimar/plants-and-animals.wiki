@@ -27,8 +27,8 @@
     Stenbär
     Humleblomster
     Daggkåpa
-    Älggräs eller Älgört
-    Brudbröd ( 'Brudbröd är en allmän karaktärsväxt för torra, solöppna ängsbacka' )
+    Älggräs  ( " gräddvita, starkt doftande blommor" - sammansatta blad, ett uddblad - 'små utväxta stjärnor' -     liknar Brudbröd men är högre med mångbladig stjälk,)
+    Brudbröd ( 'Brudbröd är en allmän karaktärsväxt för torra, solöppna ängsbacka' -  De flesta bladen är samlade i en rosett vid marken och är parflikiga med många likstora, sågtandade småblad. )
     
 
 ##Korgblommiga växter
