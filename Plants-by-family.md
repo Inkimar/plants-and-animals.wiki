@@ -186,7 +186,7 @@
     Kärleksört
 
 ##Amarantväxter
-    Svinmålla
+    Svinmålla ('ogräs' - Stjälken är upprätt, ofta ganska hård och mer eller mindre rödstrimmig. Bladen är variabla i form, men är vanligen trekantiga med glesa tänder och killik bas)
 
 ##Måreväxter
     Stormåra (Mårorna känns igen på att deras blad vanligen bildar en krans runt stjälken )
