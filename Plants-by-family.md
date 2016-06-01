@@ -89,6 +89,9 @@
     9. Rödsvingel
     10 Kruståtel
 
+##halvgräs -carex
+     Deras strån är oftast trekantiga och saknar ledknutar
+
 ##Tågväxter
     Vårfryle ('fyrverkeri', latin Luzula Pilosa "Artnamnet pilosa kommer av latinets pilus (hår) och betyder hårig")
     Knapptåg
