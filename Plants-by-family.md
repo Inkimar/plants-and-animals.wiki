@@ -78,13 +78,12 @@
     Trolldruva (med vita blommor som sitter samlade i korta, täta, toppställda klasar.Bladen är stora, nästan vågrätt utbredda och vanligen tre gånger pardelade)
 
 #Gräs - Poaceae
-    Vårbrodd
-    Ängskavle
+    1. Vårbrodd
+    2. Ängskavle
     Hundäxing
     Ängsgröe
     Vitgröe
     Lundgröe  "Inte tuvor, utan ett bestånd. Blad står nästan ut vinkelrätt."
-    Ängsgröe
     Bergslok  ('slokar', vacker)
     Fårsvingel (ofta finns fjolets gräs i tuvan eftersom ingen betar)
     Rödsvingel
