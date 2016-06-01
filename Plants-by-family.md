@@ -2,7 +2,7 @@
     Hästkastanj
     Lönn
     Ek
-    Vårtbjörk (Den Björk som är vanligast i Stockholm)
+    Vårtbjörk (vanligast i Stockholm, mörkare nere vid stammen)
     Glasbjörk
     Klibbal (Den Al som är vanligast i Stockholm, Gråal är den andra sorten)
     Hassel
@@ -11,10 +11,10 @@
     En
     Ask ('Bladen är, liksom rönnens, *parbladiga* med omkring 5 par cirka 8 cm långa blad och ett ensamt toppblad i yttersta spetsen' )
     Syren
-    Asp ( 'dallrande blad', långt bladskaft)
+    Asp ('dallrande blad', långt bladskaft)
     Sälg
-    Vanlig Fläder
-    Druvfläder
+    Vanlig Fläder (parbladig, platt blomställning - svarta bär)
+    Druvfläder (parbladig, sågade blad, uppåtstående blomställning - röda bär)
     
 
 ***
