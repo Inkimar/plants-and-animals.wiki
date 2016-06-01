@@ -7,7 +7,7 @@
     Klibbal (vanligast i Stockholm, “Klibbalen har en karaktäristisk bladform, en omvänt äggrund eller genom den urnupna spetsen omvänt hjärtlik bladskiva.“ )
     Hassel (Bladen är stora, nästan runda, vasst dubbelsågade och mjukhåriga, bladbasen är symmetrisk och hjärtlik till skillnad från alm)
     Tall
-    Alm
+    Alm (Strävhåriga blad med asymmetrisk bladbas)
     En
     Ask ('Bladen är, liksom rönnens, *parbladiga* med omkring 5 par cirka 8 cm långa blad och ett ensamt toppblad i yttersta spetsen' )
     Syren
