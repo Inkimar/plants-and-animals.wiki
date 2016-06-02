@@ -110,7 +110,7 @@
     Måbär (uppstående klasar, Bladen är små, grunt treflikiga och särskilt på undersidan glänsande.)
 
 ##Berberisväxter
-    Berberis (tornig buske som kan bli över två meter hög. Bladen är omvänt äggrunda med sågad kant,gula blommor som har en stark unken doft)
+    Berberis (**tornig** buske som kan bli över två meter hög. 'vaxartade blad' Bladen är omvänt äggrunda med sågad kant,gula blommor som har en stark unken doft)
 
 ##Flenörtsväxter
     Flenört ('luktar illa såsom stinksyska' Bladen sitter motsatta och är spetsigt äggrunda med tvär bas och grovt och ojämnt sågad kant.)
