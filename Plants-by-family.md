@@ -7,10 +7,6 @@
     Klibbal (blad - spetsen urnupen)
     Hassel (Bladen är stora, nästan runda, vasst dubbelsågade och mjukhåriga, bladbasen är symmetrisk och hjärtlik till skillnad från alm)
     Tall
-    Alm (Strävhåriga blad med asymmetrisk bladbas)
-    En
-    Ask ('Bladen är, liksom rönnens, *parbladiga* med omkring 5 par cirka 8 cm långa blad och ett ensamt toppblad i yttersta spetsen' )
-    Syren
     Asp ('dallrande blad', långt bladskaft)
     Sälg ( Bladen är stora, ovala och bredast på mitten, kanten är naggad. )
     Vanlig Fläder (parbladig, platt blomställning - svarta bär)
@@ -75,7 +71,7 @@
     Majsmörblomma ( Vid basen av stjälken sitter ett fåtal skaftade basalblad med njurlik eller hjärtlik omkrets och som i varierande grad är uppflikade, ofta med tre till fem huvudflika) 
     Vanlig smörblomma ( inga räfflor på stjälk )
     Revsmörblomma (räfflad stjälk, en vältuvecklad blomma till skillnad från Majsmörblomma)
-    Trolldruva (med vita blommor som sitter samlade i korta, täta, toppställda klasar.Bladen är stora, nästan vågrätt utbredda och vanligen tre gånger pardelade)
+    Trolldruva ("vanligen tre gånger pardelade", med vita blommor som sitter samlade i korta, täta, toppställda klasar.Bladen är stora, nästan vågrätt utbredda och vanligen tre gånger pardelade)
 
 #Gräs - Poaceae - har noder, har snärp
     1. Vårbrodd (just nu mkt 'vitt' i den )
