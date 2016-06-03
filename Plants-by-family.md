@@ -80,7 +80,7 @@
     4. Ängsgröe ( "ax åt alla hållt" -lik vitgröe, större, den är ganska styv, "översta bladet är kort, det når inte över vippan")
     5. Vitgröe ("ax åt alla hållt" -liten pyramidformad vippa,  Bladen är ljusgröna )
     6. Lundgröe (trivs i skugga - "Inte tuvor, utan bestånd. Blad står nästan ut vinkelrätt." )
-    7. Bergslok  ('slokar', vacker)
+    7. Bergslok  ('slokar', vacker) - latin "Melica nutans"
     8. Fårsvingel (ofta finns fjolårets gräs i tuvan eftersom ingen betar)
     9. Rödsvingel ("ax åt två håll", Strörre än fårsvingel , blir röd om den står i solen.)
     10 Kruståtel ( växer torrt - 'ibland krusig', platta blad)
