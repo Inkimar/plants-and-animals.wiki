@@ -116,6 +116,7 @@
 
 ##Fräkenväxter
     Åkerfräken ( inte grenad )
+    Skogsfräken.
     Sjöfräken ( ta det på habitat? "helst i vatten och i sumpiga ..."  med ogrenad eller mycket sparsamt grenad stjälk 
 
 ##Ärtväxter
