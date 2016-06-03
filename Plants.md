@@ -104,8 +104,8 @@ Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 14. Blåsippa
 15. "Natt och Dag" (eller Lundkovall, *lat. Melampyrum nemorosum*)
 16. Teveronika (*lat. Veronica chamaedrys*)
-17. Skogstry (buske *lat. Lonicera xylosteum*)
-18. Träjon ( ormbunkeväxter )
+17. Skogstry (buske *lat. Lonicera xylosteum*, motsatta blad - glest)
+18. Träjon (ormbunkeväxter, runda sporgömslen)
 19. Sälg
 20. not in list -> Olvon
 21. Majsmörblomma (*lat. Ranunculus auricomus*)
@@ -121,6 +121,7 @@ Var ?  Hellasgården. Samling 10.15. Buss 401 från Slussen kl. 10.0 <br>
 31. Sjöfräken (*lat. Equisetum fluviatile*)
 32. Stenbär  (*lat. Rubus saxatilis* -är en ört i hallonsläktet)
 33. Knapptåg (*lat Juncus conglomeratus* är en flerårig ört tillhörande familjen tågväxter. )
+34. Skogsfräken *lat Equisetum sylvaticum* )
  
 ***
 ## fifth list (2016-05-31, Samling Björkhagen kl 18)
@@ -828,6 +829,16 @@ Bild blomma <br>
 ![Sjöfräken](http://linnaeus.nrm.se/flora/orm/equiseta/equis/equiflu2.jpg) <br>
 
 ***
+Skogsfräken  (familjen fräkenväxter.)<br>
+"Blommar mellan juni och juli. Växer i våtmarker, kärr och i vissa strandområden. Bladen liknar strå som vart och ett har 10 till 30 längsgående räfflor." Källa wikipedia <br>
+[Skogsfräken, lat **'Equisetum sylvaticum'**] 
+(https://sv.wikipedia.org/wiki/Skogsfr%C3%A4ken)<br>
+Bild 1<br>
+![Skogsfräken](http://linnaeus.nrm.se/flora/orm/equiseta/equis/equisyl6.jpg) <br>
+Bild 2 <br>
+![Skogsfräken](http://linnaeus.nrm.se/flora/orm/equiseta/equis/equisyl7.jpg) <br>
+
+***
 Stenbär (familjen Rosväxter, Rosaceae)<br>
 "Stenbär är en flerårig ört som kan bli nästan fyra decimeter hög och som bildar långa förgrenade bladiga revor" Källa Virtuella floran <br>
 [Stenbär, lat **'Rubus saxatilis'**] 
@@ -842,6 +853,8 @@ Knapptåg (familjen tågväxter.)<br>
 (https://sv.wikipedia.org/wiki/Knappt%C3%A5g)<br>
 Bild  <br>
 ![Knapptåg](http://linnaeus.nrm.se/flora/mono/junca/juncu/junccon6.jpg) <br>
+
+
 
 ***
 ## Fifth list (2016-05-31, Samling Björkhagen kl 18)
