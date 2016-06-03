@@ -115,9 +115,9 @@
     Ramslök
 
 ##Fräkenväxter
-    Åkerfräken ( inte grenad )
-    Skogsfräken.
-    Sjöfräken ( ta det på habitat? "helst i vatten och i sumpiga ..."  med ogrenad eller mycket sparsamt grenad stjälk 
+    Åkerfräken (inte grenad)
+    Skogsfräken (Stjälken är rikt grenig och grenarna är smala och har talrika sidogrenar)
+    Sjöfräken (ta det på habitat? "helst i vatten och i sumpiga ..."  med ogrenad eller mycket sparsamt grenad stjälk 
 
 ##Ärtväxter
     Gökärt ('småbladen är långsmala och saknar klänge.')
