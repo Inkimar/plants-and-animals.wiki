@@ -65,7 +65,7 @@ var ? Ekebysjön. Samling ”Bråvallavägen” kl. 18.00. Roslagsbanan fån Ös
 3. Humleblomster
 4. Viol (kunna släktet)
 5. Örnbräken, ormbunke
-6. Midsommarblomster eller Skogsnäva (art Geranium sylvaticum)
+6. Midsommarblomster (ibland  *Skogsnäva* lat. Geranium sylvaticum)
 7. Kabbeleka
 8. Glasbjörk
 9. Ormbär
