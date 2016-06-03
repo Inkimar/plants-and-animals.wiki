@@ -840,7 +840,7 @@ Bild 2 <br>
 
 ***
 Stenbär (familjen Rosväxter, Rosaceae)<br>
-"Stenbär är en flerårig ört som kan bli nästan fyra decimeter hög och som bildar långa förgrenade bladiga revor" Källa Virtuella floran <br>
+inte så stor .... "Stenbär är en flerårig ört som kan bli nästan *fyra decimeter hög* och som bildar långa förgrenade bladiga revor" Källa Virtuella floran <br>
 [Stenbär, lat **'Rubus saxatilis'**] 
 (https://sv.wikipedia.org/wiki/Stenb%C3%A4r)<br>
 Bild  <br>
