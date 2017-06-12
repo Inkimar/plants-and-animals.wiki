@@ -4,17 +4,19 @@
 
 Gröen (Poa) är ett _släkte_ i familjen gräs.
  
-*Bergslok, Melica Nutans
-*Lundgröe (pyramid, 2d, i bestånd)
-*Ängsgröe, stor vippa ( pyramid, 3d)
-*Hundäxing
-*Ängskavle
-*Timotej
+* Bergslok, Melica Nutans
+* Lundgröe (pyramid, 2d, i bestånd)
+* Ängsgröe, stor vippa ( pyramid, 3d)
+* Hundäxing
+* Ängskavle
+* Timotej
 
-smultron (Fragaria vesca)
-Förgätmigej (Myosotis scorpioides) (forgetmennot)
-Vitsippa (Anemone nemorosa) handflikiga blad (har blommat)
-Blåsippa (Anemone hepatica) [ser ej]
+* smultron (Fragaria vesca)
+* Förgätmigejsläktet
+* Äkta Förgätmigej (Myosotis scorpioides) (forgetmennot)
+* Åkerförgätmigej (Myosotis arvensis)
+* Vitsippa (Anemone nemorosa) handflikiga blad (har blommat)
+* Blåsippa (Anemone hepatica) [ser ej]
 
 skogstjärna, 7 bladig krans
 
