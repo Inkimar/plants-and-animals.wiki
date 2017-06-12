@@ -31,39 +31,39 @@ Druvfläder (giftig)
 
 Strandlysing / videört.
 
-Måror:
-*Stormåra
-*Vitmåra
-*snärjmåra
+**Måror:**
+* Stormåra
+* Vitmåra
+* snärjmåra
 
 Ängsyra
 Ryssgubben
 
-Vicker (Vicia sepium) 
-*gökärt
-*häckvicker ( med klängen)
+**Vicker (Vicia sepium) **
+* gökärt
+* häckvicker (med klängen)
 
 liljekonvalj (blommar ej)
 
 Tysk lönn ( inte lika 'spetsig')
 
-såpnejlika (bågnerviga blad)
-Tjärblomster ( parvis motsatta blad)
-kärleksört
-sedum ?
-Nejlikrot  (Geum urbanum)
-Lundkovall, stora gula blommor, halvparasiter ( via rötterna)
-löktrav
-stinksiska
-Vitplister (lamium album) / Rödplister
-Stinksiska
-Trädgårdsrymling: Trollilja
+* såpnejlika (bågnerviga blad)
+* Tjärblomster ( parvis motsatta blad)
+* kärleksört
+* sedum ?
+* Nejlikrot  (Geum urbanum)
+* Lundkovall, stora gula blommor, halvparasiter ( via rötterna)
+* löktrav
+* stinksiska
+* Vitplister (lamium album) / Rödplister
+* Stinksiska
+* Trädgårdsrymling: Trollilja
 
-äkta johannesört
-midsommarblomster /skogsnäva
-Brännässla 
-rev-smörblomma
-skelört -> gul blomma, gul saft, långa hår.
+* äkta johannesört
+* midsommarblomster /skogsnäva
+* Brännässla 
+* rev-smörblomma
+* skelört -> gul blomma, gul saft, långa hår.
 
 mimikry -> en art imiterar en annan.
 
