@@ -70,7 +70,8 @@ Tysk lönn ( inte lika 'spetsig')
 * Hässlebrodd (Milium effusum) , https://sv.wikipedia.org/wiki/H%C3%A4sslebrodd
 
 * Liljekonvalj, bågnerviga
-* Måra, Stormåra ( 6-8 blad)
+* Stormåra (Galium album) ( 6-8 blad) 
+* Snärjmåra (Galium aparine) : https://sv.wikipedia.org/wiki/Sn%C3%A4rjm%C3%A5ra 
 * Vintergröna (Vinca minor)
 * Äkta johannesört (Hypericum perforatum)
 * Vitplister (Lamium album) : https://sv.wikipedia.org/wiki/Vitplister
@@ -78,14 +79,14 @@ Tysk lönn ( inte lika 'spetsig')
 * Lundkovall 'Natt och dag' (Melampyrum nemorosum) : https://sv.wikipedia.org/wiki/Natt_och_dag_(v%C3%A4xt) 
 * Getrams, Polygonatum odoratum : https://sv.wikipedia.org/wiki/Getrams
 
-* Hallon (Rubus idaeus*)
-* Ej sätt, se latingska namnet -> Lingon (Vaccinium vitis-idaea)  
-
 * Ängssyra (Rumex acetosa) : https://sv.wikipedia.org/wiki/%C3%84ngssyra
 * Bergsyra, äkta bergsyra (Rumex acetosella)
 
 * Blåbär (Vaccinium myrtillus) : https://sv.wikipedia.org/wiki/Bl%C3%A5b%C3%A4r
 * Rönn, (Sorbus aucuparia) : https://sv.wikipedia.org/wiki/R%C3%B6nn
+
+* Häckvicker (Vicia sepium) : https://sv.wikipedia.org/wiki/H%C3%A4ckvicker 
+- längst ut finns ett klänge.
 
 **repris**
 * lundgröe (*itler-gräs)
@@ -108,6 +109,8 @@ sporgömmor som 'punkt'
 **familjen rosväxter**
 * Nejlikrot (Geum urbanum) : https://sv.wikipedia.org/wiki/Nejlikrot
 * Hägg (Prunus padus) : https://sv.wikipedia.org/wiki/H%C3%A4gg
+* Hallon (Rubus idaeus*)
+* Ej sett, se latingska namnet -> Lingon (Vaccinium vitis-idaea) 
 
 ### familjen flockblommiga växter (Apiaceae)
 Hundkäx eller hundloka (Anthriscus sylvestris)
@@ -122,7 +125,11 @@ work-in-progress.
 Etymologi. Släktnamnet Vicia är ett latinskt namn på vicker som användes redan av Varro omkring 200 f. Kr.
 http://linnaeus.nrm.se/flora/di/faba/vicia/welcome.html
 
-idaeus , grekisk mytologi
+**idaeus** , grekisk mytologi
 http://www.mythindex.com/greek-mythology/I/Idaeus.html
+
+**Askskottsjuka**
+https://sv.wikipedia.org/wiki/Askskottsjuka
+https://www.skogssallskapet.se/artiklar--reportage/artiklar/2008-09-16-ask-och-alm---borta-om-bara-tio-ar.html
 
 Släkt+genus
