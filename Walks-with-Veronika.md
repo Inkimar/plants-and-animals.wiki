@@ -5,7 +5,7 @@ Gröen (Poa) är ett _släkte_ i familjen gräs.
 * Bergslok, Melica Nutans
 * Lundgröe (pyramid, 2d, i bestånd)
 * Ängsgröe, stor vippa ( pyramid, 3d)
-* Hundäxing
+* Hundäxing (platt stam)
 * Ängskavle (Alopecurus pratensis)
 * Timotej
 
@@ -89,6 +89,19 @@ Tysk lönn ( inte lika 'spetsig')
 * Häckvicker (Vicia sepium) : https://sv.wikipedia.org/wiki/H%C3%A4ckvicker 
 längst ut finns ett klänge.
 
+* Gulvial (Lathyrus pratensis)  : https://sv.wikipedia.org/wiki/Gulvial
+gul blomma
+
+* Åkertistel (Cirsium arvense) : https://sv.wikipedia.org/wiki/%C3%85kertistel
+
+* Strandlysing eller videört (Lysimachia vulgaris) : https://sv.wikipedia.org/wiki/Strandlysing
+gul blomma 
+
+* Blodnäva (Geranium sanguineum) : https://sv.wikipedia.org/wiki/Blodn%C3%A4va 
+* Skogsnäva eller midsommarblomster (Geranium sylvaticum) 
+
+**Gräs**
+* Ängsgröe (Poa pratensis) : https://sv.wikipedia.org/wiki/%C3%84ngsgr%C3%B6e
 
 **familjen flockblommiga växter (Apiaceae)**
 * Hundkäx eller hundloka (Anthriscus sylvestris)
