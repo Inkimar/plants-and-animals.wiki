@@ -92,10 +92,22 @@ Tysk lönn ( inte lika 'spetsig')
 * hundäxing
 
 **Första mossan**
-Bergklomossa eller cypressfläta (Hypnum cupressiforme) : https://sv.wikipedia.org/wiki/Bergklomossa
+* Bergklomossa eller cypressfläta (Hypnum cupressiforme) : https://sv.wikipedia.org/wiki/Bergklomossa
 
 **Ormbunkar**
-Stensöta (Polypodium vulgare)
+* Stensöta (Polypodium vulgare) : https://sv.wikipedia.org/wiki/Stens%C3%B6ta 
+Växer på sten, små sporgömmor
+* Majbräken (Athyrium filix-femina) : https://sv.wikipedia.org/wiki/Majbr%C3%A4ken
+sporgömmor som 'komma'
+
+* Träjon (Dryopteris filix-mas, synonym Dryopteris abbreviata) : https://sv.wikipedia.org/wiki/Tr%C3%A4jon
+sporgömmor som 'punkt'
+
+
+
+**familjen rosväxter**
+* Nejlikrot (Geum urbanum) : https://sv.wikipedia.org/wiki/Nejlikrot
+* Hägg (Prunus padus) : https://sv.wikipedia.org/wiki/H%C3%A4gg
 
 ### familjen flockblommiga växter (Apiaceae)
 Hundkäx eller hundloka (Anthriscus sylvestris)
