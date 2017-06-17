@@ -6,8 +6,9 @@ Gröen (Poa) är ett _släkte_ i familjen gräs.
 * Lundgröe (pyramid, 2d, i bestånd)
 * Ängsgröe, stor vippa ( pyramid, 3d)
 * Hundäxing
-* Ängskavle
+* Ängskavle (Alopecurus pratensis)
 * Timotej
+
 
 * smultron (Fragaria vesca)
 * Förgätmigejsläktet
@@ -86,14 +87,26 @@ Tysk lönn ( inte lika 'spetsig')
 * Rönn, (Sorbus aucuparia) : https://sv.wikipedia.org/wiki/R%C3%B6nn
 
 * Häckvicker (Vicia sepium) : https://sv.wikipedia.org/wiki/H%C3%A4ckvicker 
-- längst ut finns ett klänge.
+längst ut finns ett klänge.
+
+
+**familjen flockblommiga växter (Apiaceae)**
+* Hundkäx eller hundloka (Anthriscus sylvestris)
+* Kirskål (Aegopodium podagraria) - "Gammal kulturväxt"
 
 **repris**
 * lundgröe (*itler-gräs)
 * hundäxing
+* Ängskavle (Alopecurus pratensis)
+
+***
+
 
 **Första mossan**
 * Bergklomossa eller cypressfläta (Hypnum cupressiforme) : https://sv.wikipedia.org/wiki/Bergklomossa
+
+***
+
 
 **Ormbunkar**
 * Stensöta (Polypodium vulgare) : https://sv.wikipedia.org/wiki/Stens%C3%B6ta 
@@ -104,7 +117,10 @@ sporgömmor som 'komma'
 * Träjon (Dryopteris filix-mas, synonym Dryopteris abbreviata) : https://sv.wikipedia.org/wiki/Tr%C3%A4jon
 sporgömmor som 'punkt'
 
+* Vitklöver (Trifolium repens) 
+* Rödklöver (Trifolium pratense)
 
+***
 
 **familjen rosväxter**
 * Nejlikrot (Geum urbanum) : https://sv.wikipedia.org/wiki/Nejlikrot
@@ -112,8 +128,7 @@ sporgömmor som 'punkt'
 * Hallon (Rubus idaeus*)
 * Ej sett, se latingska namnet -> Lingon (Vaccinium vitis-idaea) 
 
-### familjen flockblommiga växter (Apiaceae)
-Hundkäx eller hundloka (Anthriscus sylvestris)
+
 
 ## Annat
 mimikry -> en art imiterar en annan.
