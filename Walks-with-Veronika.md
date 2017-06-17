@@ -1,6 +1,4 @@
-## 2017-06-09, Friday ( 16 degrees, cloudy)
-
-### outside NRM
+## 2017-06-09, Friday (outside NRM)
 
 Gröen (Poa) är ett _släkte_ i familjen gräs.
  
@@ -36,14 +34,14 @@ Strandlysing / videört.
 * Vitmåra
 * snärjmåra
 
-Ängsyra
-Ryssgubben
+* Ängsyra
+* Ryssgubben
 
 **Vicker (Vicia sepium) **
 * gökärt
 * häckvicker (med klängen)
 
-liljekonvalj (blommar ej)
+liljekonvalj (blommar ej) 
 
 Tysk lönn ( inte lika 'spetsig')
 
@@ -57,7 +55,7 @@ Tysk lönn ( inte lika 'spetsig')
 * stinksiska
 * Vitplister (lamium album) / Rödplister
 * Stinksiska
-* Trädgårdsrymling: Trollilja
+* Trädgårdsrymling: Krollilja (Lilium martagon) https://sv.wikipedia.org/wiki/Krollilja
 
 * äkta johannesört
 * midsommarblomster /skogsnäva
@@ -65,8 +63,54 @@ Tysk lönn ( inte lika 'spetsig')
 * rev-smörblomma
 * skelört -> gul blomma, gul saft, långa hår.
 
+
+## 2017-06-16, Friday (outside NRM)
+
+**Nytt Gräs**
+* Hässlebrodd (Milium effusum) , https://sv.wikipedia.org/wiki/H%C3%A4sslebrodd
+
+* Liljekonvalj, bågnerviga
+* Måra, Stormåra ( 6-8 blad)
+* Vintergröna (Vinca minor)
+* Äkta johannesört (Hypericum perforatum)
+* Vitplister (Lamium album) : https://sv.wikipedia.org/wiki/Vitplister
+* Grässtjärnblomma (Stellaria graminea): https://sv.wikipedia.org/wiki/Gr%C3%A4sstj%C3%A4rnblomma
+* Lundkovall 'Natt och dag' (Melampyrum nemorosum) : https://sv.wikipedia.org/wiki/Natt_och_dag_(v%C3%A4xt) 
+* Getrams, Polygonatum odoratum : https://sv.wikipedia.org/wiki/Getrams
+
+* Hallon (Rubus idaeus*)
+* Ej sätt, se latingska namnet -> Lingon (Vaccinium vitis-idaea)  
+
+* Ängssyra (Rumex acetosa) : https://sv.wikipedia.org/wiki/%C3%84ngssyra
+* Bergsyra, äkta bergsyra (Rumex acetosella)
+
+* Blåbär (Vaccinium myrtillus) : https://sv.wikipedia.org/wiki/Bl%C3%A5b%C3%A4r
+* Rönn, (Sorbus aucuparia) : https://sv.wikipedia.org/wiki/R%C3%B6nn
+
+**repris**
+* lundgröe (*itler-gräs)
+* hundäxing
+
+**Första mossan**
+Bergklomossa eller cypressfläta (Hypnum cupressiforme) : https://sv.wikipedia.org/wiki/Bergklomossa
+
+**Ormbunkar**
+Stensöta (Polypodium vulgare)
+
+### familjen flockblommiga växter (Apiaceae)
+Hundkäx eller hundloka (Anthriscus sylvestris)
+
+## Annat
 mimikry -> en art imiterar en annan.
 
 ramsa:
 - Alma har hasses kind, hasse har almas ( Hassel mjukare blad, buske)
 work-in-progress.
+
+Etymologi. Släktnamnet Vicia är ett latinskt namn på vicker som användes redan av Varro omkring 200 f. Kr.
+http://linnaeus.nrm.se/flora/di/faba/vicia/welcome.html
+
+idaeus , grekisk mytologi
+http://www.mythindex.com/greek-mythology/I/Idaeus.html
+
+Släkt+genus
