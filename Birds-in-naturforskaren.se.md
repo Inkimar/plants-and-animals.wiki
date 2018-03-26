@@ -1,7 +1,7 @@
 https://birds.dina-web.net/species/
 
 <ul>
-  <li><a href="5f9a4f4b-3ee3-49ec-aa8b-d3da4af0e08a.html">Alfågel <em>Clangula hyemalis</em></a></li>
+  <li><a href="https://beta-naturforskaren.dina-web.net/nf-naturalist/species5f9a4f4b-3ee3-49ec-aa8b-d3da4af0e08a">Alfågel <em>Clangula hyemalis</em></a></li>
   <li><a href="9e73678b-e613-45d4-97c0-45cd0d5feb51.html">Ängspiplärka <em>Anthus pratensis</em></a></li>
   <li><a href="aec317f2-49a2-48f5-be04-27e1c36c0e7d.html">Ärtsångare <em>Sylvia curruca</em></a></li>
   <li><a href="4685f093-2f92-4d59-89b0-909b4168a317.html">Backsvala <em>Riparia riparia</em></a></li>
