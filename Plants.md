@@ -1,3 +1,6 @@
+# Växtbilderna.
+startar längre ner -> https://github.com/Inkimar/plants-and-animals/wiki/Plants#first-list--2016-05-12-with-images 
+
 # Växter 
 Se också [Sorterade växter](https://github.com/Inkimar/plants-and-animals/wiki/Plants-by-family)
 
